@@ -1,0 +1,51 @@
+Kanal,Persona,Harcama,Tiklama,Siparis_Sayisi,Temel_AOV,Bölge,Ürün ID,Segment,Churn rate,Kampanya
+LinkedIn Ads,Fiyat Odaklı,26963,1187,26,3826,APAC,P-103,Yeni Kazanım,0.179,Sadakat Programı
+Google Search,Scale-up,15287,390,74,5304,EMEA,P-101,Yüksek Değerli,0.088,Özel İndirim
+LinkedIn Ads,Scale-up,22097,208,72,7182,NA,P-101,Yeni Kazanım,0.06,Özel İndirim
+Google Search,Fiyat Odaklı,29695,1373,44,5224,EMEA,P-104,Churn Riski,0.095,Özel İndirim
+Webinar,Startup,40954,273,89,6410,NA,P-102,Sadık Müşteri,0.14,Özel İndirim
+Webinar,Kalite Arayan,49873,1628,87,7715,APAC,P-103,Yüksek Değerli,0.109,Yeni Ürün Lansmanı
+LinkedIn Ads,Kalite Arayan,13800,325,98,3346,NA,P-101,Yeni Kazanım,0.147,Özel İndirim
+LinkedIn Ads,Startup,13419,254,19,4649,NA,P-104,Sadık Müşteri,0.067,Yeni Ürün Lansmanı
+Meta Ads,Kalite Arayan,32990,1271,25,5482,EMEA,P-103,Yeni Kazanım,0.084,Özel İndirim
+Google Search,Kalite Arayan,25303,1781,58,5140,NA,P-104,Yeni Kazanım,0.247,Yeni Ürün Lansmanı
+Content Marketing,Fiyat Odaklı,32242,1021,97,6628,EMEA,P-104,Yeni Kazanım,0.23,Yeni Ürün Lansmanı
+Google Search,Startup,32569,1267,30,7911,APAC,P-101,Churn Riski,0.132,Özel İndirim
+LinkedIn Ads,Kurumsal,30006,623,70,3300,APAC,P-103,Sadık Müşteri,0.167,Özel İndirim
+Webinar,Kalite Arayan,26067,615,94,1936,NA,P-103,Sadık Müşteri,0.051,Yeni Ürün Lansmanı
+Webinar,Kurumsal,47971,1796,20,7831,APAC,P-103,Yüksek Değerli,0.058,Yeni Ürün Lansmanı
+LinkedIn Ads,Fiyat Odaklı,46512,1670,50,4137,APAC,P-101,Yüksek Değerli,0.146,Yeni Ürün Lansmanı
+Webinar,Scale-up,39369,1064,56,5747,EMEA,P-102,Yüksek Değerli,0.175,Sadakat Programı
+Meta Ads,Scale-up,12733,603,67,4504,EMEA,P-104,Yüksek Değerli,0.125,Yeniden Pazarlama
+Webinar,Kurumsal,30069,358,14,3427,EMEA,P-103,Churn Riski,0.153,Özel İndirim
+Meta Ads,Startup,14695,1665,16,7573,EMEA,P-101,Yeni Kazanım,0.161,Sadakat Programı
+LinkedIn Ads,Fiyat Odaklı,17422,1233,19,8239,NA,P-104,Yüksek Değerli,0.205,Özel İndirim
+Meta Ads,Scale-up,26360,1532,59,3828,APAC,P-104,Yeni Kazanım,0.247,Sadakat Programı
+Google Search,Fiyat Odaklı,32047,1969,23,3822,EMEA,P-104,Sadık Müşteri,0.156,Özel İndirim
+Content Marketing,Kurumsal,47685,332,24,7539,EMEA,P-102,Yüksek Değerli,0.197,Sadakat Programı
+Google Search,Kurumsal,43382,1390,15,7570,NA,P-102,Yeni Kazanım,0.063,Yeniden Pazarlama
+Webinar,Scale-up,42260,776,49,7809,EMEA,P-103,Yeni Kazanım,0.112,Özel İndirim
+Webinar,Kalite Arayan,31596,1271,65,7641,APAC,P-103,Sadık Müşteri,0.078,Yeni Ürün Lansmanı
+Google Search,Startup,38925,499,38,7979,NA,P-102,Sadık Müşteri,0.158,Özel İndirim
+Content Marketing,Scale-up,10309,902,90,3143,APAC,P-102,Yeni Kazanım,0.063,Yeniden Pazarlama
+Meta Ads,Startup,35488,1435,21,3740,NA,P-102,Sadık Müşteri,0.233,Yeni Ürün Lansmanı
+LinkedIn Ads,Kurumsal,35177,749,83,3954,NA,P-104,Sadık Müşteri,0.109,Yeni Ürün Lansmanı
+Content Marketing,Scale-up,29046,1299,89,5695,EMEA,P-104,Churn Riski,0.25,Yeni Ürün Lansmanı
+Google Search,Fiyat Odaklı,12295,307,95,6065,APAC,P-102,Yeni Kazanım,0.174,Yeni Ürün Lansmanı
+Meta Ads,Startup,25292,1223,38,4152,EMEA,P-103,Sadık Müşteri,0.143,Yeni Ürün Lansmanı
+LinkedIn Ads,Kurumsal,33248,1683,36,5573,EMEA,P-104,Sadık Müşteri,0.159,Yeniden Pazarlama
+Webinar,Scale-up,17055,1881,74,7318,NA,P-103,Yüksek Değerli,0.185,Sadakat Programı
+Content Marketing,Kalite Arayan,16867,619,85,4250,APAC,P-101,Yeni Kazanım,0.061,Sadakat Programı
+Webinar,Fiyat Odaklı,33294,1537,44,8690,APAC,P-103,Churn Riski,0.244,Özel İndirim
+Content Marketing,Fiyat Odaklı,43026,1949,60,8143,APAC,P-104,Churn Riski,0.148,Özel İndirim
+Meta Ads,Fiyat Odaklı,11123,1201,83,4282,EMEA,P-101,Sadık Müşteri,0.234,Özel İndirim
+Content Marketing,Scale-up,32261,286,90,4364,EMEA,P-102,Sadık Müşteri,0.236,Yeniden Pazarlama
+Content Marketing,Kalite Arayan,19317,472,63,3868,EMEA,P-101,Sadık Müşteri,0.201,Sadakat Programı
+LinkedIn Ads,Scale-up,13648,345,72,2304,EMEA,P-101,Yeni Kazanım,0.243,Sadakat Programı
+Webinar,Startup,18269,1026,61,5185,NA,P-102,Yüksek Değerli,0.079,Yeniden Pazarlama
+Meta Ads,Scale-up,38668,1385,33,6177,NA,P-102,Sadık Müşteri,0.156,Özel İndirim
+LinkedIn Ads,Scale-up,12457,1318,24,8018,EMEA,P-102,Yeni Kazanım,0.216,Sadakat Programı
+Google Search,Startup,49729,1913,52,7595,EMEA,P-102,Yeni Kazanım,0.162,Yeni Ürün Lansmanı
+LinkedIn Ads,Scale-up,12639,1004,40,1557,EMEA,P-104,Yüksek Değerli,0.175,Yeniden Pazarlama
+LinkedIn Ads,Fiyat Odaklı,35224,925,74,6702,NA,P-102,Yeni Kazanım,0.145,Özel İndirim
+Meta Ads,Scale-up,40191,348,64,2887,APAC,P-103,Sadık Müşteri,0.109,Özel İndirim

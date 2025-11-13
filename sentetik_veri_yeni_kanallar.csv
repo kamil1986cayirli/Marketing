@@ -1,0 +1,1001 @@
+Kanal,Persona,Harcama,Tiklama,Siparis_Sayisi,Temel_AOV,Bölge,Ürün ID,Segment,Churn rate,Kampanya
+Web,Startup,59529,380,65,6511,LATAM,P-102,Sadık Müşteri,0.2869211831264309,Yeniden Pazarlama
+Chatbot,Fiyat Odaklı,24022,344,14,5399,APAC,P-201,Sadık Müşteri,0.19829416536171962,Sadakat Programı
+WhatsApp,Kalite Arayan,21305,1132,17,8312,LATAM,P-101,Stratejik Hesap,0.26804256619426475,Ücretsiz Danışmanlık
+Mağaza,Kurumsal,48941,428,15,3959,LATAM,P-202,Yeni Kazanım,0.13416315554914443,Ücretsiz Danışmanlık
+Mağaza,Kurumsal,60068,759,78,8056,EMEA,P-202,Yüksek Değerli,0.10397950536538178,Sadakat Programı
+Partner,Startup,40115,711,130,6912,LATAM,P-202,Sadık Müşteri,0.14481502090401968,Sektör Raporu İndirme
+Web,Akademisyen,12202,938,107,5505,LATAM,P-103,Yüksek Değerli,0.07077678238377708,Sadakat Programı
+WhatsApp,Fiyat Odaklı,10648,2137,-3,4731,LATAM,P-102,Stratejik Hesap,0.20107346601955367,Özel İndirim
+E-posta,Kurumsal,9241,1688,109,10826,LATAM,P-103,Yeni Kazanım,0.13211109601432056,Ücretsiz Danışmanlık
+Web,Teknoloji Lideri,2077,1248,93,3448,APAC,P-103,Yeni Kazanım,0.10943187284701411,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,41572,924,9,6297,EMEA,P-202,Stratejik Hesap,0.20227494462424228,Yeni Ürün Lansmanı
+API,Fiyat Odaklı,62940,942,51,3619,EMEA,P-103,Stratejik Hesap,0.07199734619370227,Sektör Raporu İndirme
+Chatbot,Teknoloji Lideri,38986,1460,98,10099,LATAM,P-201,Yeni Kazanım,0.22383833634789346,Yeni Ürün Lansmanı
+Chatbot,Scale-up,-1772,1635,80,7802,LATAM,P-103,Yeni Kazanım,0.12477697417624867,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,35255,620,17,3802,APAC,P-201,Sadık Müşteri,0.25466269017772647,Ücretsiz Danışmanlık
+Chatbot,Scale-up,35843,1262,82,6846,LATAM,P-202,Churn Riski,0.1315669845108268,Özel İndirim
+Sosyal Medya,Akademisyen,81880,-129,-6,6194,LATAM,P-103,Yüksek Değerli,0.21284479762894062,Yeniden Pazarlama
+Mobil,Startup,8609,1381,54,4216,EMEA,P-103,Yeni Kazanım,0.17696337705761947,Özel İndirim
+Partner,Teknoloji Lideri,31048,1756,100,7473,APAC,P-104,Sadık Müşteri,0.22172832484307373,Sadakat Programı
+Mağaza,Fiyat Odaklı,75160,1047,62,6531,EMEA,P-202,Sadık Müşteri,0.17144128725115113,Özel İndirim
+Sosyal Medya,Fiyat Odaklı,48736,2473,44,6087,APAC,P-102,Stratejik Hesap,0.030774782063433176,Özel İndirim
+Çağrı Merkezi,Akademisyen,51121,638,91,5429,LATAM,P-103,Yüksek Değerli,0.2427402539697334,Özel İndirim
+Mobil,Teknoloji Lideri,41679,1385,94,6637,LATAM,P-101,Yüksek Değerli,0.15576475152650032,Yeniden Pazarlama
+API,Pazarlama Müdürü,46210,1213,105,6122,APAC,P-103,Sadık Müşteri,0.2253465678412081,Sektör Raporu İndirme
+Chatbot,Teknoloji Lideri,55630,1169,91,5687,LATAM,P-102,Yüksek Değerli,0.21747223247588854,Sadakat Programı
+WhatsApp,Akademisyen,22236,1159,98,3898,EMEA,P-201,Sadık Müşteri,0.10138001476286587,Özel İndirim
+Mağaza,Kalite Arayan,57743,1310,86,9864,LATAM,P-202,Sadık Müşteri,0.09015593430676966,Özel İndirim
+Partner,Kalite Arayan,10380,1814,70,2851,APAC,P-202,Yeni Kazanım,0.21470455344758366,Sadakat Programı
+Sosyal Medya,Startup,46177,2175,64,6629,LATAM,P-201,Yüksek Değerli,0.13866546019026388,Yeniden Pazarlama
+Mağaza,Akademisyen,43029,1236,53,4717,APAC,P-202,Sadık Müşteri,0.23700012358594014,Yeniden Pazarlama
+Mağaza,Pazarlama Müdürü,26301,1792,20,10032,LATAM,P-103,Churn Riski,0.1485846153540418,Ücretsiz Danışmanlık
+E-posta,Startup,38791,760,29,3227,LATAM,P-102,Churn Riski,0.24389965383486079,Yeni Ürün Lansmanı
+Web,Akademisyen,26170,1758,52,3657,APAC,P-103,Yüksek Değerli,0.19629766581097136,Ücretsiz Danışmanlık
+Sosyal Medya,Pazarlama Müdürü,16719,719,69,3057,LATAM,P-101,Churn Riski,0.1855629616542256,Rekabetçi Karşılaştırma
+Partner,Teknoloji Lideri,31828,1979,110,6362,EMEA,P-104,Yeni Kazanım,0.13305241198867582,Ücretsiz Danışmanlık
+Web,Scale-up,16040,2717,60,2027,EMEA,P-104,Yeni Kazanım,0.1811567920523702,Yeniden Pazarlama
+Partner,Kurumsal,46060,1154,95,4313,APAC,P-202,Churn Riski,0.25734032961740766,Özel İndirim
+Partner,Scale-up,15070,-129,98,401,APAC,P-104,Sadık Müşteri,0.15841948200244854,Yeni Ürün Lansmanı
+E-posta,Scale-up,54249,864,53,6150,LATAM,P-104,Stratejik Hesap,0.20485420509983254,Rekabetçi Karşılaştırma
+WhatsApp,Fiyat Odaklı,14409,2075,81,4258,APAC,P-103,Sadık Müşteri,0.16639740764710356,Yeni Ürün Lansmanı
+Mobil,Kalite Arayan,27353,1614,53,1733,LATAM,P-201,Yeni Kazanım,0.17260393239872937,Rekabetçi Karşılaştırma
+Chatbot,Kurumsal,26126,1407,106,8310,APAC,P-104,Stratejik Hesap,0.299425640053938,Sektör Raporu İndirme
+Chatbot,Fiyat Odaklı,67150,1923,83,2194,APAC,P-201,Churn Riski,0.2580445025330791,Sektör Raporu İndirme
+Çağrı Merkezi,Kalite Arayan,46218,1567,21,7572,LATAM,P-202,Churn Riski,0.1690185271127932,Ücretsiz Danışmanlık
+Web,Teknoloji Lideri,34813,2066,67,3744,APAC,P-103,Stratejik Hesap,0.17973108295596454,Yeniden Pazarlama
+API,Kurumsal,49762,1863,117,9629,EMEA,P-104,Yeni Kazanım,0.10704571803522162,Sektör Raporu İndirme
+Mağaza,Akademisyen,-1772,2273,55,7451,APAC,P-201,Stratejik Hesap,0.14899942534995078,Rekabetçi Karşılaştırma
+Partner,Teknoloji Lideri,38361,1481,76,2960,LATAM,P-102,Yüksek Değerli,0.1872622760696045,Rekabetçi Karşılaştırma
+WhatsApp,Startup,81297,1853,80,3192,LATAM,P-103,Churn Riski,0.23019298909008062,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,42053,1028,26,7083,EMEA,P-201,Yeni Kazanım,0.22215024426512828,Özel İndirim
+Chatbot,Kurumsal,40697,828,78,4865,EMEA,P-202,Yüksek Değerli,0.0747305473332135,Rekabetçi Karşılaştırma
+Mobil,Teknoloji Lideri,50801,2398,14,5103,LATAM,P-202,Sadık Müşteri,0.24021693390352217,Rekabetçi Karşılaştırma
+Çağrı Merkezi,Scale-up,58112,1384,40,8787,LATAM,P-104,Sadık Müşteri,0.15567822971372697,Sektör Raporu İndirme
+Mağaza,Kalite Arayan,-1772,1785,97,3623,APAC,P-103,Yüksek Değerli,0.08442915467343085,Yeni Ürün Lansmanı
+Mağaza,Teknoloji Lideri,3871,1321,73,5769,LATAM,P-103,Churn Riski,0.2687256809750349,Sadakat Programı
+Web,Scale-up,43693,838,51,7975,APAC,P-103,Yüksek Değerli,0.2787912795955398,Sektör Raporu İndirme
+Sosyal Medya,Scale-up,24227,1245,76,7604,LATAM,P-101,Yüksek Değerli,0.18364112973533303,Sektör Raporu İndirme
+Mobil,Kurumsal,66874,2214,59,5128,APAC,P-202,Sadık Müşteri,0.21894344100180196,Özel İndirim
+Chatbot,Pazarlama Müdürü,32637,1615,62,4798,EMEA,P-104,Sadık Müşteri,0.2235961636585584,Yeniden Pazarlama
+WhatsApp,Kurumsal,-1435,73,83,1092,LATAM,P-101,Churn Riski,0.273436452680522,Rekabetçi Karşılaştırma
+API,Teknoloji Lideri,12589,1091,37,2837,LATAM,P-104,Stratejik Hesap,0.22047238048826584,Yeni Ürün Lansmanı
+Chatbot,Scale-up,-1772,2450,63,6349,LATAM,P-102,Churn Riski,0.05740414594220378,Özel İndirim
+Çağrı Merkezi,Fiyat Odaklı,34342,1092,51,5184,APAC,P-102,Churn Riski,0.3221434303124401,Sadakat Programı
+API,Pazarlama Müdürü,35305,12,8,5727,APAC,P-202,Sadık Müşteri,0.24725080994635665,Sadakat Programı
+Mağaza,Pazarlama Müdürü,30337,2525,30,8192,EMEA,P-104,Sadık Müşteri,0.12230315083948315,Sadakat Programı
+Çağrı Merkezi,Pazarlama Müdürü,61968,1701,114,2502,EMEA,P-101,Sadık Müşteri,0.08104733202718356,Rekabetçi Karşılaştırma
+API,Startup,64486,1190,74,4932,APAC,P-201,Churn Riski,0.20276317765418536,Yeniden Pazarlama
+Çağrı Merkezi,Teknoloji Lideri,35683,985,17,6018,EMEA,P-102,Stratejik Hesap,0.1406476550913189,Sadakat Programı
+Web,Akademisyen,-1772,1974,9,3736,LATAM,P-202,Yüksek Değerli,0.18889613119892384,Sadakat Programı
+Mağaza,Kurumsal,52256,869,57,9194,APAC,P-201,Yeni Kazanım,0.22168905752054546,Ücretsiz Danışmanlık
+Chatbot,Akademisyen,50953,2018,114,7858,LATAM,P-103,Stratejik Hesap,0.11778828506192542,Sektör Raporu İndirme
+Mobil,Fiyat Odaklı,45778,1606,55,6277,APAC,P-201,Yeni Kazanım,0.07418727099447314,Yeni Ürün Lansmanı
+Mağaza,Kurumsal,59919,1404,105,10121,APAC,P-202,Churn Riski,0.19332417279091918,Ücretsiz Danışmanlık
+Mobil,Startup,14760,1336,73,1705,EMEA,P-104,Yüksek Değerli,0.12041022105781918,Özel İndirim
+WhatsApp,Fiyat Odaklı,81533,1118,77,5516,APAC,P-201,Sadık Müşteri,0.17430871604887258,Sektör Raporu İndirme
+Mağaza,Kurumsal,19082,1949,16,6472,EMEA,P-102,Yüksek Değerli,0.056163684491939675,Sektör Raporu İndirme
+Çağrı Merkezi,Kalite Arayan,55032,649,93,3199,LATAM,P-103,Stratejik Hesap,0.14271617872810718,Ücretsiz Danışmanlık
+E-posta,Pazarlama Müdürü,3766,134,50,6304,EMEA,P-201,Stratejik Hesap,0.21943193328631133,Yeni Ürün Lansmanı
+Sosyal Medya,Fiyat Odaklı,19695,1655,90,2708,LATAM,P-202,Yeni Kazanım,0.2107842185583786,Sadakat Programı
+WhatsApp,Akademisyen,71173,1667,34,7301,EMEA,P-202,Churn Riski,0.10018529632244108,Yeniden Pazarlama
+API,Kurumsal,33779,1564,67,8239,LATAM,P-102,Yeni Kazanım,0.07005008499751847,Yeni Ürün Lansmanı
+Mağaza,Kurumsal,56941,1515,73,6232,LATAM,P-102,Yüksek Değerli,0.16397041885021008,Yeni Ürün Lansmanı
+Mobil,Teknoloji Lideri,44254,1019,56,801,LATAM,P-104,Stratejik Hesap,0.20722265109406837,Rekabetçi Karşılaştırma
+Partner,Akademisyen,37060,1773,75,3065,EMEA,P-103,Stratejik Hesap,0.19485959681461465,Rekabetçi Karşılaştırma
+WhatsApp,Kalite Arayan,67964,1206,52,6979,APAC,P-102,Yüksek Değerli,0.12209408476101044,Yeni Ürün Lansmanı
+Chatbot,Pazarlama Müdürü,34289,906,39,5590,LATAM,P-101,Yeni Kazanım,0.18634424678500253,Yeni Ürün Lansmanı
+Web,Scale-up,1801,1025,115,401,EMEA,P-103,Yeni Kazanım,0.28189093209641236,Sektör Raporu İndirme
+Çağrı Merkezi,Akademisyen,22368,2612,97,8712,LATAM,P-102,Yeni Kazanım,0.17899263591650522,Yeniden Pazarlama
+Chatbot,Scale-up,50866,57,36,5885,EMEA,P-104,Yeni Kazanım,0.033174253015408495,Özel İndirim
+Partner,Teknoloji Lideri,47590,1577,80,3443,LATAM,P-101,Stratejik Hesap,0.17883840483610225,Yeni Ürün Lansmanı
+Mağaza,Kalite Arayan,6297,95,36,8079,APAC,P-104,Yüksek Değerli,0.32485223972718424,Ücretsiz Danışmanlık
+Partner,Kurumsal,24028,1164,21,3804,LATAM,P-201,Yeni Kazanım,0.06060065068179907,Sektör Raporu İndirme
+Partner,Akademisyen,27029,942,96,3777,LATAM,P-202,Churn Riski,0.165077841219433,Sektör Raporu İndirme
+Çağrı Merkezi,Pazarlama Müdürü,31579,-129,4,6452,APAC,P-202,Sadık Müşteri,0.14476645635697927,Sektör Raporu İndirme
+Partner,Teknoloji Lideri,10318,1502,92,10087,APAC,P-101,Stratejik Hesap,0.17032569775092368,Yeni Ürün Lansmanı
+E-posta,Scale-up,26047,979,53,9685,APAC,P-201,Stratejik Hesap,0.17812861040923206,Yeniden Pazarlama
+E-posta,Startup,23938,-129,54,6455,EMEA,P-102,Yüksek Değerli,0.2531456860245827,Yeni Ürün Lansmanı
+WhatsApp,Pazarlama Müdürü,55502,1808,75,6718,EMEA,P-102,Yüksek Değerli,0.16944524143570383,Yeni Ürün Lansmanı
+WhatsApp,Kalite Arayan,56293,2214,81,7559,LATAM,P-102,Churn Riski,0.2640357104774493,Sadakat Programı
+Mobil,Pazarlama Müdürü,36200,2251,33,2324,APAC,P-103,Yüksek Değerli,0.15338723236139715,Yeniden Pazarlama
+Partner,Kurumsal,31020,1481,85,7182,LATAM,P-101,Yüksek Değerli,0.13494619645379355,Yeniden Pazarlama
+Mobil,Startup,42212,1269,65,3660,EMEA,P-201,Churn Riski,0.10963858128353823,Yeni Ürün Lansmanı
+Partner,Fiyat Odaklı,22087,2141,19,6350,EMEA,P-102,Yüksek Değerli,0.01858370263181977,Özel İndirim
+Web,Startup,15138,2382,55,4955,APAC,P-202,Stratejik Hesap,0.184595733501442,Sadakat Programı
+Chatbot,Kalite Arayan,19486,2008,108,6817,APAC,P-202,Yüksek Değerli,0.3256489030349075,Özel İndirim
+Chatbot,Startup,25912,597,118,5838,EMEA,P-103,Sadık Müşteri,0.19906848741983812,Ücretsiz Danışmanlık
+Chatbot,Fiyat Odaklı,14788,1374,85,401,EMEA,P-104,Churn Riski,0.21719467252253088,Rekabetçi Karşılaştırma
+WhatsApp,Teknoloji Lideri,42678,1536,21,5993,APAC,P-102,Stratejik Hesap,0.12995722918572414,Sektör Raporu İndirme
+Mağaza,Startup,54622,6,78,7177,EMEA,P-202,Churn Riski,0.143338809238515,Rekabetçi Karşılaştırma
+Chatbot,Kurumsal,5875,1557,90,6675,APAC,P-104,Stratejik Hesap,0.24082444744199766,Rekabetçi Karşılaştırma
+E-posta,Kurumsal,39797,2717,86,5274,APAC,P-101,Stratejik Hesap,0.322055056174264,Yeni Ürün Lansmanı
+Chatbot,Pazarlama Müdürü,34641,1673,88,9732,EMEA,P-103,Stratejik Hesap,0.28074808710060906,Sektör Raporu İndirme
+Sosyal Medya,Kalite Arayan,46454,2240,73,6332,LATAM,P-102,Yüksek Değerli,0.22659419949874823,Yeniden Pazarlama
+Mağaza,Kalite Arayan,38996,1362,59,6654,LATAM,P-102,Stratejik Hesap,0.1655082397939671,Yeni Ürün Lansmanı
+Sosyal Medya,Scale-up,8684,1187,41,8205,EMEA,P-103,Churn Riski,0.1793554760702923,Rekabetçi Karşılaştırma
+Sosyal Medya,Startup,12707,1497,-3,6462,EMEA,P-102,Yüksek Değerli,0.10294974501402945,Yeni Ürün Lansmanı
+Web,Startup,39887,682,73,3241,APAC,P-104,Yüksek Değerli,0.047847403836848365,Özel İndirim
+Mobil,Akademisyen,60914,582,67,401,LATAM,P-103,Stratejik Hesap,0.07333928208980427,Sadakat Programı
+E-posta,Teknoloji Lideri,-1772,2099,80,4317,EMEA,P-103,Yüksek Değerli,0.16667027451617178,Sektör Raporu İndirme
+Mobil,Teknoloji Lideri,46543,2171,16,7480,LATAM,P-201,Sadık Müşteri,0.13955837771788968,Sektör Raporu İndirme
+Mağaza,Startup,64298,563,83,4634,EMEA,P-202,Yüksek Değerli,0.04615987760496136,Ücretsiz Danışmanlık
+WhatsApp,Kurumsal,36049,1896,130,7583,LATAM,P-104,Yüksek Değerli,0.15975940781300776,Rekabetçi Karşılaştırma
+WhatsApp,Kalite Arayan,50845,1178,64,5916,APAC,P-104,Yüksek Değerli,0.13746123847524605,Yeniden Pazarlama
+Mağaza,Kurumsal,24475,1468,59,8828,APAC,P-201,Churn Riski,0.06968643107126722,Yeniden Pazarlama
+Partner,Kalite Arayan,36757,1550,72,4781,EMEA,P-201,Stratejik Hesap,0.1333563915986849,Ücretsiz Danışmanlık
+Sosyal Medya,Akademisyen,5164,1914,130,6731,EMEA,P-201,Sadık Müşteri,0.13726113291708397,Sadakat Programı
+Web,Startup,-1772,1294,27,6829,APAC,P-104,Sadık Müşteri,0.11380666082358568,Yeniden Pazarlama
+Chatbot,Teknoloji Lideri,59104,2197,68,9373,APAC,P-102,Yüksek Değerli,0.23622600400083177,Sektör Raporu İndirme
+Sosyal Medya,Kurumsal,18544,1448,34,1175,EMEA,P-102,Churn Riski,0.011776659906342857,Sadakat Programı
+WhatsApp,Startup,29684,1662,43,4364,APAC,P-202,Yeni Kazanım,0.005201009851717786,Yeniden Pazarlama
+Sosyal Medya,Kalite Arayan,10097,670,60,7704,APAC,P-102,Churn Riski,0.16298063738106774,Yeni Ürün Lansmanı
+Sosyal Medya,Fiyat Odaklı,9602,2706,107,9486,EMEA,P-103,Yüksek Değerli,0.1703450707497074,Ücretsiz Danışmanlık
+Web,Teknoloji Lideri,35611,1557,122,6149,EMEA,P-102,Yeni Kazanım,0.19478344666615177,Yeni Ürün Lansmanı
+Sosyal Medya,Akademisyen,23918,1722,76,4788,EMEA,P-102,Yüksek Değerli,0.11996715183262145,Yeniden Pazarlama
+Chatbot,Teknoloji Lideri,47221,143,49,7471,LATAM,P-103,Churn Riski,0.0899077810958876,Ücretsiz Danışmanlık
+Çağrı Merkezi,Teknoloji Lideri,48790,678,130,7756,APAC,P-202,Yüksek Değerli,0.16213966440748045,Ücretsiz Danışmanlık
+WhatsApp,Pazarlama Müdürü,46019,2079,47,4617,EMEA,P-201,Stratejik Hesap,0.1276928183582798,Ücretsiz Danışmanlık
+Web,Startup,44289,1432,42,6380,APAC,P-104,Churn Riski,0.28575521275422144,Sektör Raporu İndirme
+Çağrı Merkezi,Startup,72465,-65,1,8553,APAC,P-201,Stratejik Hesap,0.1370014105427228,Ücretsiz Danışmanlık
+Mağaza,Fiyat Odaklı,16806,1944,108,10367,EMEA,P-102,Yüksek Değerli,0.15850120875851698,Ücretsiz Danışmanlık
+API,Startup,38112,867,94,7434,LATAM,P-201,Yüksek Değerli,0.32799999999999996,Rekabetçi Karşılaştırma
+E-posta,Startup,63101,2197,130,5649,EMEA,P-201,Yüksek Değerli,0.14727108780940384,Özel İndirim
+E-posta,Teknoloji Lideri,65875,1177,14,5398,APAC,P-103,Sadık Müşteri,0.2068358788880389,Özel İndirim
+Mağaza,Scale-up,9354,1377,110,6960,EMEA,P-101,Yüksek Değerli,0.21398702639418576,Rekabetçi Karşılaştırma
+API,Pazarlama Müdürü,32696,2039,64,5240,LATAM,P-103,Sadık Müşteri,0.22073677251836984,Rekabetçi Karşılaştırma
+Partner,Fiyat Odaklı,67844,627,88,6021,LATAM,P-104,Yüksek Değerli,0.1856829191683909,Yeni Ürün Lansmanı
+Web,Teknoloji Lideri,49958,562,6,2832,EMEA,P-201,Churn Riski,0.17809598031216262,Sadakat Programı
+E-posta,Kurumsal,43377,1104,111,8851,LATAM,P-202,Yüksek Değerli,0.1706787894274884,Rekabetçi Karşılaştırma
+Partner,Pazarlama Müdürü,34688,1800,88,2622,EMEA,P-104,Stratejik Hesap,0.11703059324944642,Yeniden Pazarlama
+Web,Teknoloji Lideri,31193,332,60,4432,LATAM,P-202,Yüksek Değerli,0.18854103895579147,Yeni Ürün Lansmanı
+Partner,Akademisyen,45333,102,83,5785,EMEA,P-103,Sadık Müşteri,0.32363771884989734,Ücretsiz Danışmanlık
+E-posta,Fiyat Odaklı,33958,1798,35,10624,EMEA,P-103,Yeni Kazanım,0.2587545898969645,Sektör Raporu İndirme
+API,Pazarlama Müdürü,38372,827,42,4456,LATAM,P-103,Sadık Müşteri,0.1868276061437357,Özel İndirim
+E-posta,Scale-up,40922,970,46,3834,APAC,P-103,Stratejik Hesap,0.23060675297301783,Ücretsiz Danışmanlık
+Mağaza,Fiyat Odaklı,25001,-26,-1,4128,APAC,P-104,Stratejik Hesap,0.09377459714457322,Yeni Ürün Lansmanı
+WhatsApp,Akademisyen,50465,775,90,9775,EMEA,P-102,Stratejik Hesap,0.14205546565244181,Yeniden Pazarlama
+Mobil,Fiyat Odaklı,81880,1232,101,401,EMEA,P-102,Yüksek Değerli,0.2379060339170703,Rekabetçi Karşılaştırma
+Sosyal Medya,Scale-up,1880,1870,38,2973,EMEA,P-104,Sadık Müşteri,0.2806861564896449,Yeni Ürün Lansmanı
+Sosyal Medya,Pazarlama Müdürü,46086,713,73,10826,APAC,P-103,Yeni Kazanım,0.10157279349222453,Özel İndirim
+Chatbot,Akademisyen,23274,2365,52,7046,LATAM,P-202,Yüksek Değerli,0.12436045681150326,Yeniden Pazarlama
+API,Scale-up,51417,772,72,2709,EMEA,P-201,Yeni Kazanım,0.32799999999999996,Sektör Raporu İndirme
+WhatsApp,Fiyat Odaklı,40248,773,40,5429,EMEA,P-101,Yeni Kazanım,0.1703557047842951,Ücretsiz Danışmanlık
+Mağaza,Scale-up,55298,2283,31,5708,APAC,P-102,Yüksek Değerli,0.3073540430013577,Yeniden Pazarlama
+Mağaza,Teknoloji Lideri,64001,1381,97,7698,LATAM,P-103,Yeni Kazanım,0.17912848639488918,Ücretsiz Danışmanlık
+Mağaza,Akademisyen,43317,862,59,10237,APAC,P-201,Churn Riski,0.18224769119518885,Özel İndirim
+Partner,Startup,63087,1132,129,6529,LATAM,P-201,Churn Riski,0.1384876298815819,Yeni Ürün Lansmanı
+Çağrı Merkezi,Fiyat Odaklı,-1772,2158,63,4156,APAC,P-102,Yüksek Değerli,0.23748604366517778,Sektör Raporu İndirme
+Mobil,Kalite Arayan,72732,2235,30,7547,APAC,P-202,Stratejik Hesap,0.27042261721873523,Özel İndirim
+Çağrı Merkezi,Scale-up,47160,682,103,3751,APAC,P-103,Yüksek Değerli,0.08062080121118444,Özel İndirim
+Web,Akademisyen,61947,1208,82,2895,EMEA,P-104,Yeni Kazanım,0.1347626612549084,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,13602,1299,86,1038,EMEA,P-101,Yüksek Değerli,0.23530652348000264,Özel İndirim
+Web,Pazarlama Müdürü,21789,566,101,1536,EMEA,P-104,Yüksek Değerli,0.15244384884153514,Yeni Ürün Lansmanı
+Chatbot,Kalite Arayan,42339,1199,39,3245,LATAM,P-202,Stratejik Hesap,0.1235833194393138,Yeni Ürün Lansmanı
+Chatbot,Startup,38910,1241,57,2526,LATAM,P-104,Churn Riski,0.24279963612303762,Ücretsiz Danışmanlık
+WhatsApp,Pazarlama Müdürü,45224,2013,55,6336,LATAM,P-201,Sadık Müşteri,0.2502489167208056,Özel İndirim
+Mağaza,Akademisyen,62087,2059,18,2471,LATAM,P-102,Yüksek Değerli,0.12705316343590267,Rekabetçi Karşılaştırma
+Chatbot,Kalite Arayan,2127,1013,52,401,APAC,P-201,Yeni Kazanım,0.17956549200922972,Yeniden Pazarlama
+Mobil,Kurumsal,59758,1092,106,2868,EMEA,P-102,Sadık Müşteri,0.06686048432851058,Ücretsiz Danışmanlık
+API,Teknoloji Lideri,39443,1689,69,4330,EMEA,P-202,Churn Riski,0.09168801268633575,Özel İndirim
+Sosyal Medya,Akademisyen,34981,839,16,3989,EMEA,P-104,Churn Riski,0.17256912474458183,Yeniden Pazarlama
+API,Teknoloji Lideri,8315,1638,9,9419,APAC,P-102,Churn Riski,0.16521127202023975,Ücretsiz Danışmanlık
+Mobil,Scale-up,49853,1177,117,3968,LATAM,P-101,Yeni Kazanım,0.08602475225319794,Ücretsiz Danışmanlık
+Mağaza,Teknoloji Lideri,-1772,578,58,7787,APAC,P-102,Sadık Müşteri,0.10592699621521276,Yeniden Pazarlama
+WhatsApp,Kurumsal,52911,586,39,5487,APAC,P-102,Yüksek Değerli,0.07823777677233648,Sektör Raporu İndirme
+Mağaza,Pazarlama Müdürü,7874,2222,52,5428,EMEA,P-102,Churn Riski,0.19881658855367185,Yeniden Pazarlama
+Mağaza,Akademisyen,40393,1131,11,3401,LATAM,P-102,Yeni Kazanım,0.006641494225295197,Sadakat Programı
+Mobil,Akademisyen,36761,2353,109,5386,EMEA,P-202,Churn Riski,0.08247893612461246,Yeniden Pazarlama
+Çağrı Merkezi,Kalite Arayan,63876,888,48,3581,APAC,P-104,Sadık Müşteri,0.014946397186977017,Yeni Ürün Lansmanı
+E-posta,Startup,35509,1435,107,5970,EMEA,P-102,Sadık Müşteri,0.19595785674168428,Yeni Ürün Lansmanı
+Çağrı Merkezi,Kurumsal,24663,2717,63,4932,EMEA,P-102,Yüksek Değerli,0.019722259725503705,Yeni Ürün Lansmanı
+WhatsApp,Scale-up,28609,518,109,3122,LATAM,P-104,Stratejik Hesap,0.16523684653628676,Yeniden Pazarlama
+WhatsApp,Fiyat Odaklı,66050,-54,70,8071,EMEA,P-103,Churn Riski,0.29277151502868254,Ücretsiz Danışmanlık
+WhatsApp,Scale-up,50552,2113,90,6627,APAC,P-104,Yüksek Değerli,0.2954613459482304,Yeni Ürün Lansmanı
+Çağrı Merkezi,Akademisyen,31154,675,85,4391,EMEA,P-102,Yeni Kazanım,0.019470487874736653,Yeniden Pazarlama
+API,Kalite Arayan,34293,1223,82,5908,EMEA,P-102,Sadık Müşteri,0.18639066320374661,Yeni Ürün Lansmanı
+Web,Kurumsal,6294,839,73,5322,EMEA,P-104,Yeni Kazanım,0.0842721003786428,Sektör Raporu İndirme
+Çağrı Merkezi,Startup,47442,1420,53,3319,EMEA,P-201,Stratejik Hesap,0.06807719660764038,Yeni Ürün Lansmanı
+Mobil,Pazarlama Müdürü,2241,591,126,5716,LATAM,P-201,Yüksek Değerli,0.1537192538462834,Ücretsiz Danışmanlık
+Çağrı Merkezi,Pazarlama Müdürü,55086,1115,31,3949,EMEA,P-202,Sadık Müşteri,0.2601514034568525,Özel İndirim
+API,Scale-up,41975,1543,61,3121,EMEA,P-202,Stratejik Hesap,0.2102865768501716,Özel İndirim
+Çağrı Merkezi,Scale-up,81880,551,62,1389,APAC,P-104,Churn Riski,0.10599307174831574,Yeniden Pazarlama
+API,Akademisyen,16121,761,75,4619,APAC,P-104,Yüksek Değerli,0.2186452189228221,Rekabetçi Karşılaştırma
+Mağaza,Teknoloji Lideri,37108,1001,47,6985,EMEA,P-104,Stratejik Hesap,-0.007999999999999997,Özel İndirim
+WhatsApp,Fiyat Odaklı,77105,265,72,3761,LATAM,P-102,Sadık Müşteri,0.10299428639031949,Yeni Ürün Lansmanı
+Mağaza,Scale-up,64336,950,56,10826,LATAM,P-201,Yüksek Değerli,0.09736667636547394,Sektör Raporu İndirme
+E-posta,Kurumsal,24620,1318,8,7799,EMEA,P-103,Yeni Kazanım,0.1689326108071061,Özel İndirim
+Chatbot,Startup,43981,965,62,8869,LATAM,P-102,Yüksek Değerli,0.1466311329197942,Yeniden Pazarlama
+API,Startup,39310,1053,24,7568,LATAM,P-103,Yüksek Değerli,0.15149812713853836,Sektör Raporu İndirme
+E-posta,Akademisyen,45201,1224,3,10271,LATAM,P-102,Churn Riski,0.14886077050585678,Ücretsiz Danışmanlık
+Chatbot,Kurumsal,24568,791,66,3525,LATAM,P-104,Sadık Müşteri,0.16449740344774094,Yeni Ürün Lansmanı
+E-posta,Kalite Arayan,37389,1707,78,401,EMEA,P-102,Yüksek Değerli,0.205564660945574,Sadakat Programı
+Chatbot,Pazarlama Müdürü,5645,2214,79,4396,LATAM,P-202,Stratejik Hesap,0.17456534413577904,Yeniden Pazarlama
+Chatbot,Fiyat Odaklı,42111,921,80,6962,LATAM,P-201,Churn Riski,0.1401644386325611,Yeni Ürün Lansmanı
+Mağaza,Fiyat Odaklı,48737,1567,-4,5923,EMEA,P-201,Sadık Müşteri,0.19458776890545287,Yeni Ürün Lansmanı
+Chatbot,Startup,34483,1074,15,6240,EMEA,P-102,Sadık Müşteri,0.22825037187681996,Sektör Raporu İndirme
+E-posta,Scale-up,5287,1486,128,8912,EMEA,P-101,Yüksek Değerli,0.11861451036453094,Rekabetçi Karşılaştırma
+Web,Kurumsal,60067,2302,26,6512,APAC,P-102,Yeni Kazanım,0.15800801344376744,Rekabetçi Karşılaştırma
+Web,Teknoloji Lideri,46938,1583,82,7578,EMEA,P-201,Churn Riski,0.254885596474713,Sadakat Programı
+Mağaza,Pazarlama Müdürü,23993,31,38,3135,LATAM,P-103,Churn Riski,0.07524601644429366,Ücretsiz Danışmanlık
+API,Kalite Arayan,33364,1546,64,2737,APAC,P-202,Stratejik Hesap,0.30587389865861747,Sektör Raporu İndirme
+Mobil,Kurumsal,7694,2076,40,9661,LATAM,P-202,Sadık Müşteri,0.05649457624877578,Sektör Raporu İndirme
+Mağaza,Akademisyen,17693,1086,80,5794,EMEA,P-103,Yüksek Değerli,0.13532473741582124,Yeni Ürün Lansmanı
+Chatbot,Teknoloji Lideri,27953,1915,66,3943,LATAM,P-102,Stratejik Hesap,0.08734833879106679,Sadakat Programı
+E-posta,Kalite Arayan,65115,768,46,3948,EMEA,P-103,Yüksek Değerli,0.32799999999999996,Sektör Raporu İndirme
+Chatbot,Teknoloji Lideri,25813,227,26,3877,APAC,P-104,Stratejik Hesap,0.12279290334721892,Sektör Raporu İndirme
+Çağrı Merkezi,Teknoloji Lideri,52739,1333,70,3724,APAC,P-103,Stratejik Hesap,0.12299191393987632,Ücretsiz Danışmanlık
+Partner,Scale-up,27942,42,20,2257,APAC,P-103,Yeni Kazanım,0.13331119911568928,Rekabetçi Karşılaştırma
+Sosyal Medya,Teknoloji Lideri,44485,1074,76,1701,LATAM,P-101,Yüksek Değerli,0.1703034753795517,Yeniden Pazarlama
+Sosyal Medya,Kurumsal,36293,2113,130,5038,EMEA,P-104,Stratejik Hesap,0.13666710261333093,Özel İndirim
+Mobil,Kurumsal,57638,-62,107,4021,EMEA,P-101,Stratejik Hesap,0.15217905634655493,Özel İndirim
+Mağaza,Akademisyen,28016,367,85,8365,EMEA,P-102,Yüksek Değerli,-0.007999999999999997,Rekabetçi Karşılaştırma
+Partner,Teknoloji Lideri,6182,535,58,6285,APAC,P-103,Yüksek Değerli,0.16725407403577422,Yeni Ürün Lansmanı
+Web,Teknoloji Lideri,10191,1194,-4,6214,LATAM,P-104,Yeni Kazanım,0.16413246976539392,Yeniden Pazarlama
+Chatbot,Akademisyen,28077,988,17,3637,APAC,P-102,Churn Riski,0.24510210862890247,Sektör Raporu İndirme
+Mağaza,Teknoloji Lideri,12988,2189,104,5227,LATAM,P-103,Sadık Müşteri,0.26655828352218974,Rekabetçi Karşılaştırma
+Chatbot,Startup,47899,1887,35,6458,APAC,P-201,Churn Riski,0.14783048479154395,Sadakat Programı
+WhatsApp,Scale-up,29468,1574,38,7366,LATAM,P-104,Sadık Müşteri,0.22746551617578828,Ücretsiz Danışmanlık
+Mağaza,Scale-up,81880,1336,56,5296,EMEA,P-201,Churn Riski,0.07534056094991949,Yeniden Pazarlama
+Çağrı Merkezi,Akademisyen,2706,1505,25,8294,LATAM,P-102,Yeni Kazanım,0.22358768675223886,Yeniden Pazarlama
+WhatsApp,Akademisyen,43553,651,20,5556,APAC,P-104,Sadık Müşteri,0.11730965877924837,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,15536,1820,60,7562,APAC,P-202,Churn Riski,0.06874656679553424,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,28887,481,31,4284,LATAM,P-101,Sadık Müşteri,0.14799860004441334,Ücretsiz Danışmanlık
+Web,Fiyat Odaklı,42244,1806,36,904,LATAM,P-102,Stratejik Hesap,0.2738092928463552,Rekabetçi Karşılaştırma
+WhatsApp,Teknoloji Lideri,-1772,2044,35,6222,APAC,P-103,Yüksek Değerli,0.177077852678172,Sektör Raporu İndirme
+WhatsApp,Kurumsal,44251,1381,79,7389,EMEA,P-103,Yüksek Değerli,0.2814255199916159,Sektör Raporu İndirme
+Web,Kurumsal,79306,1117,53,7006,LATAM,P-104,Sadık Müşteri,0.1033284797489888,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,29728,1510,55,6615,LATAM,P-101,Sadık Müşteri,0.24583840653875377,Yeniden Pazarlama
+Mağaza,Akademisyen,44735,-129,81,4645,APAC,P-101,Yüksek Değerli,0.11098888775693735,Özel İndirim
+Chatbot,Startup,60833,1443,56,3474,LATAM,P-104,Yeni Kazanım,0.18059368457253855,Sektör Raporu İndirme
+Web,Fiyat Odaklı,35819,1160,52,6946,APAC,P-101,Yüksek Değerli,0.17990787274671957,Yeni Ürün Lansmanı
+Mobil,Scale-up,27045,1203,77,6626,APAC,P-104,Churn Riski,0.21519132786680806,Yeni Ürün Lansmanı
+Mağaza,Akademisyen,-1772,1718,84,4102,LATAM,P-202,Stratejik Hesap,0.18260942960608806,Yeni Ürün Lansmanı
+Mobil,Scale-up,52755,1186,56,8371,LATAM,P-104,Churn Riski,0.10408586710156892,Ücretsiz Danışmanlık
+Çağrı Merkezi,Kurumsal,36887,462,64,3280,EMEA,P-103,Yüksek Değerli,0.23254834756325815,Ücretsiz Danışmanlık
+WhatsApp,Pazarlama Müdürü,17961,1141,35,4045,EMEA,P-202,Stratejik Hesap,0.30007972235744307,Ücretsiz Danışmanlık
+Mobil,Scale-up,41932,1283,32,9718,APAC,P-102,Yüksek Değerli,0.116411120828916,Ücretsiz Danışmanlık
+WhatsApp,Akademisyen,26987,1315,87,7756,APAC,P-202,Churn Riski,0.01714438800623197,Yeni Ürün Lansmanı
+Mobil,Kalite Arayan,28150,1347,76,4621,EMEA,P-101,Sadık Müşteri,0.20232738953755097,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,52025,1944,77,6270,EMEA,P-101,Stratejik Hesap,0.13644986819309068,Yeni Ürün Lansmanı
+Sosyal Medya,Kurumsal,11108,498,71,5931,EMEA,P-202,Sadık Müşteri,0.15232056401869742,Sadakat Programı
+Chatbot,Startup,61304,1357,63,401,APAC,P-104,Stratejik Hesap,0.20683753598198815,Yeni Ürün Lansmanı
+Mobil,Teknoloji Lideri,9860,2115,85,3219,APAC,P-102,Stratejik Hesap,0.12651770812970842,Sektör Raporu İndirme
+E-posta,Teknoloji Lideri,25325,57,93,5406,APAC,P-103,Yüksek Değerli,0.14139392861839062,Yeni Ürün Lansmanı
+API,Teknoloji Lideri,79728,1359,92,4625,EMEA,P-202,Sadık Müşteri,0.15477824694455175,Özel İndirim
+API,Kalite Arayan,62988,839,58,6167,LATAM,P-202,Churn Riski,0.27930488958893684,Yeni Ürün Lansmanı
+Sosyal Medya,Teknoloji Lideri,41322,985,108,8422,LATAM,P-202,Yüksek Değerli,0.16510520298191622,Sadakat Programı
+Mağaza,Scale-up,19479,622,69,4714,LATAM,P-202,Yeni Kazanım,0.06470300255294367,Yeni Ürün Lansmanı
+Çağrı Merkezi,Teknoloji Lideri,28132,1122,83,2833,APAC,P-103,Sadık Müşteri,0.06785965835889209,Rekabetçi Karşılaştırma
+WhatsApp,Teknoloji Lideri,40810,2490,71,6366,LATAM,P-202,Stratejik Hesap,0.1737640969911022,Ücretsiz Danışmanlık
+Sosyal Medya,Pazarlama Müdürü,40058,377,70,4701,APAC,P-101,Churn Riski,0.07313069164289335,Yeniden Pazarlama
+E-posta,Scale-up,37356,442,36,5137,LATAM,P-103,Churn Riski,0.03879382785640058,Yeniden Pazarlama
+Web,Kurumsal,38620,351,85,4790,EMEA,P-202,Stratejik Hesap,0.21313244756548666,Sektör Raporu İndirme
+Mobil,Pazarlama Müdürü,34758,2412,130,10826,LATAM,P-102,Sadık Müşteri,0.21701627957428754,Rekabetçi Karşılaştırma
+API,Fiyat Odaklı,8928,923,49,401,APAC,P-202,Yüksek Değerli,0.13351840642134322,Rekabetçi Karşılaştırma
+Mağaza,Teknoloji Lideri,28401,1220,64,4543,EMEA,P-102,Churn Riski,0.1860138556249927,Yeniden Pazarlama
+Mağaza,Fiyat Odaklı,58512,963,46,5526,EMEA,P-103,Churn Riski,0.17764232172406352,Sektör Raporu İndirme
+Mağaza,Pazarlama Müdürü,10478,595,45,3540,APAC,P-104,Stratejik Hesap,0.21050554816851047,Yeniden Pazarlama
+Chatbot,Scale-up,35280,1077,113,7835,APAC,P-102,Sadık Müşteri,0.21069041120801574,Yeni Ürün Lansmanı
+Web,Startup,22020,2717,39,7614,LATAM,P-104,Churn Riski,-0.007999999999999997,Ücretsiz Danışmanlık
+Web,Fiyat Odaklı,41611,2184,45,5414,APAC,P-104,Churn Riski,0.14364296690195358,Sektör Raporu İndirme
+E-posta,Scale-up,31091,657,8,4844,APAC,P-102,Yüksek Değerli,0.20380157225227397,Yeniden Pazarlama
+Mağaza,Kalite Arayan,70353,1678,36,5250,APAC,P-202,Churn Riski,0.1301614641045699,Rekabetçi Karşılaştırma
+WhatsApp,Kurumsal,49927,672,4,5268,APAC,P-202,Stratejik Hesap,0.16559169205120242,Özel İndirim
+Mağaza,Pazarlama Müdürü,11667,29,83,5336,LATAM,P-102,Churn Riski,0.2222675693015274,Özel İndirim
+Mağaza,Kalite Arayan,53391,1931,130,5055,LATAM,P-103,Stratejik Hesap,0.16913921014111852,Yeni Ürün Lansmanı
+API,Akademisyen,22969,2026,49,6181,APAC,P-202,Sadık Müşteri,0.28233227945975614,Sadakat Programı
+Mobil,Fiyat Odaklı,27128,1949,5,7461,EMEA,P-104,Yeni Kazanım,0.252115622215903,Ücretsiz Danışmanlık
+Sosyal Medya,Akademisyen,45871,918,92,2392,APAC,P-103,Yeni Kazanım,0.15331516812567209,Ücretsiz Danışmanlık
+Sosyal Medya,Startup,28922,1124,37,2851,APAC,P-103,Yüksek Değerli,0.1470104377727917,Yeni Ürün Lansmanı
+Mağaza,Pazarlama Müdürü,58054,1747,105,1067,APAC,P-104,Churn Riski,-0.007999999999999997,Rekabetçi Karşılaştırma
+Partner,Scale-up,22972,1504,52,7750,EMEA,P-102,Yüksek Değerli,0.13682095554687648,Ücretsiz Danışmanlık
+E-posta,Akademisyen,26245,969,40,6176,EMEA,P-201,Sadık Müşteri,0.055375021794261764,Rekabetçi Karşılaştırma
+API,Akademisyen,25458,136,55,6827,LATAM,P-101,Churn Riski,0.18026853044538438,Ücretsiz Danışmanlık
+Çağrı Merkezi,Teknoloji Lideri,27367,1315,87,1883,APAC,P-101,Yüksek Değerli,0.17484612160219254,Rekabetçi Karşılaştırma
+Sosyal Medya,Teknoloji Lideri,62396,1971,54,10097,APAC,P-102,Yüksek Değerli,0.2179171757921802,Özel İndirim
+Sosyal Medya,Akademisyen,52498,422,44,3980,APAC,P-202,Churn Riski,0.2735077098036176,Sadakat Programı
+Partner,Teknoloji Lideri,75246,1672,54,5966,EMEA,P-104,Sadık Müşteri,0.160636237215823,Yeniden Pazarlama
+Mağaza,Scale-up,81880,1463,18,7719,APAC,P-104,Stratejik Hesap,0.32799999999999996,Yeniden Pazarlama
+E-posta,Startup,17582,1748,75,3014,EMEA,P-104,Stratejik Hesap,0.18115868240482821,Özel İndirim
+Web,Startup,40750,1830,1,4140,LATAM,P-202,Yeni Kazanım,0.058790063395451245,Ücretsiz Danışmanlık
+Çağrı Merkezi,Startup,14521,765,46,5994,LATAM,P-103,Churn Riski,0.11813492639876971,Ücretsiz Danışmanlık
+Partner,Akademisyen,22907,137,87,10826,EMEA,P-202,Churn Riski,0.1331527154519446,Özel İndirim
+Web,Fiyat Odaklı,26011,874,71,6305,APAC,P-103,Yüksek Değerli,0.20968914004154357,Ücretsiz Danışmanlık
+Partner,Pazarlama Müdürü,17025,1842,81,9641,EMEA,P-103,Stratejik Hesap,0.08758155527314512,Özel İndirim
+Sosyal Medya,Teknoloji Lideri,17136,868,59,8617,APAC,P-101,Stratejik Hesap,0.1390837405556973,Yeniden Pazarlama
+Mobil,Teknoloji Lideri,36232,765,101,6476,EMEA,P-103,Churn Riski,0.14994584585708076,Rekabetçi Karşılaştırma
+Çağrı Merkezi,Pazarlama Müdürü,13668,-2,92,3008,LATAM,P-104,Yeni Kazanım,0.12717383575249902,Yeni Ürün Lansmanı
+Sosyal Medya,Scale-up,56987,2430,76,8244,APAC,P-101,Yüksek Değerli,0.22708368036787624,Ücretsiz Danışmanlık
+Çağrı Merkezi,Kurumsal,19958,1799,92,1707,EMEA,P-202,Yüksek Değerli,0.21359136107133833,Rekabetçi Karşılaştırma
+Mobil,Kalite Arayan,81880,1761,87,9627,APAC,P-102,Stratejik Hesap,0.25525528575717543,Yeniden Pazarlama
+WhatsApp,Teknoloji Lideri,29771,1896,46,6047,APAC,P-104,Yeni Kazanım,0.13646218010674896,Yeniden Pazarlama
+WhatsApp,Teknoloji Lideri,40784,1630,16,401,EMEA,P-202,Stratejik Hesap,0.2581077653113066,Yeniden Pazarlama
+Mobil,Kalite Arayan,12014,1071,75,4666,LATAM,P-102,Yeni Kazanım,0.054524032254352345,Ücretsiz Danışmanlık
+E-posta,Pazarlama Müdürü,75165,1126,80,7207,EMEA,P-201,Churn Riski,0.05258957186872604,Sektör Raporu İndirme
+E-posta,Teknoloji Lideri,62823,946,98,4930,LATAM,P-201,Stratejik Hesap,0.0664379408753167,Yeni Ürün Lansmanı
+WhatsApp,Fiyat Odaklı,45516,2717,30,7363,LATAM,P-201,Sadık Müşteri,0.1634506965749054,Rekabetçi Karşılaştırma
+Chatbot,Fiyat Odaklı,10931,1615,31,3364,APAC,P-101,Stratejik Hesap,0.25809591044494995,Yeniden Pazarlama
+Chatbot,Kurumsal,43701,922,77,2198,APAC,P-202,Yüksek Değerli,0.11495644844628432,Ücretsiz Danışmanlık
+API,Pazarlama Müdürü,15673,1554,59,5353,EMEA,P-201,Yeni Kazanım,0.12490737943186254,Ücretsiz Danışmanlık
+Chatbot,Scale-up,70037,550,-2,5617,APAC,P-104,Churn Riski,0.14558486682016036,Yeni Ürün Lansmanı
+Çağrı Merkezi,Teknoloji Lideri,56294,2261,74,4646,LATAM,P-104,Yüksek Değerli,0.20815828854110438,Yeni Ürün Lansmanı
+Mobil,Pazarlama Müdürü,41276,787,-1,8672,APAC,P-201,Yeni Kazanım,0.12483345871077153,Sadakat Programı
+WhatsApp,Scale-up,-1772,1578,29,3363,APAC,P-201,Yeni Kazanım,0.1204079125571046,Özel İndirim
+API,Pazarlama Müdürü,18577,1962,107,6336,LATAM,P-201,Yeni Kazanım,0.05599957954167836,Yeni Ürün Lansmanı
+API,Fiyat Odaklı,53739,1499,123,5710,EMEA,P-202,Yeni Kazanım,0.11736952268566164,Rekabetçi Karşılaştırma
+E-posta,Teknoloji Lideri,64788,1302,20,1558,EMEA,P-104,Churn Riski,0.25611947654731937,Ücretsiz Danışmanlık
+E-posta,Pazarlama Müdürü,62606,1245,50,2165,EMEA,P-202,Yeni Kazanım,0.16993249889880138,Yeni Ürün Lansmanı
+Web,Scale-up,5772,1199,63,5566,APAC,P-104,Yüksek Değerli,0.10403272306207662,Özel İndirim
+Mobil,Fiyat Odaklı,45613,845,121,10599,LATAM,P-201,Stratejik Hesap,0.26077431021617836,Sektör Raporu İndirme
+Sosyal Medya,Scale-up,60635,931,45,7016,APAC,P-201,Yüksek Değerli,0.11629926945432853,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,4376,2244,45,1126,EMEA,P-102,Sadık Müşteri,0.2753547480191924,Rekabetçi Karşılaştırma
+Çağrı Merkezi,Kurumsal,39102,1163,113,401,APAC,P-102,Stratejik Hesap,0.27405793236784154,Yeniden Pazarlama
+Çağrı Merkezi,Akademisyen,45030,703,49,7409,LATAM,P-202,Yeni Kazanım,0.1671629949175983,Yeniden Pazarlama
+Partner,Pazarlama Müdürü,32940,886,86,5290,APAC,P-103,Churn Riski,0.04385096575083798,Yeniden Pazarlama
+Mağaza,Startup,298,1986,11,8452,EMEA,P-202,Churn Riski,0.32799999999999996,Özel İndirim
+Partner,Kurumsal,32415,1697,55,3285,EMEA,P-101,Yüksek Değerli,0.19343979267627676,Özel İndirim
+API,Startup,32382,1618,5,6431,EMEA,P-202,Churn Riski,0.13702839813356282,Sadakat Programı
+Çağrı Merkezi,Kalite Arayan,36153,1062,26,7698,APAC,P-101,Sadık Müşteri,0.23856267304619166,Yeniden Pazarlama
+E-posta,Akademisyen,27413,1627,90,4392,EMEA,P-202,Yüksek Değerli,0.21842857186825318,Özel İndirim
+API,Kurumsal,29947,799,60,4447,APAC,P-104,Stratejik Hesap,0.2667072041363238,Ücretsiz Danışmanlık
+WhatsApp,Teknoloji Lideri,38433,1061,50,5600,APAC,P-104,Churn Riski,0.11018076753596737,Yeniden Pazarlama
+E-posta,Startup,48578,1897,36,6923,APAC,P-104,Churn Riski,0.18798217940685863,Yeni Ürün Lansmanı
+WhatsApp,Kurumsal,32863,1832,54,5499,APAC,P-104,Stratejik Hesap,0.0686535401070907,Rekabetçi Karşılaştırma
+Sosyal Medya,Akademisyen,30649,569,71,8025,LATAM,P-104,Yüksek Değerli,0.21557546100546982,Yeniden Pazarlama
+API,Teknoloji Lideri,41211,655,94,4355,APAC,P-101,Churn Riski,0.16089991072149776,Ücretsiz Danışmanlık
+E-posta,Fiyat Odaklı,-1149,1311,-6,2141,LATAM,P-102,Churn Riski,0.1850104203062141,Ücretsiz Danışmanlık
+API,Akademisyen,49305,2412,33,10588,LATAM,P-103,Churn Riski,0.15111114088804262,Yeni Ürün Lansmanı
+API,Pazarlama Müdürü,39256,-66,67,3991,EMEA,P-202,Stratejik Hesap,0.14281088243949996,Sadakat Programı
+Mobil,Teknoloji Lideri,40103,1427,58,4083,EMEA,P-104,Churn Riski,0.09384953607802454,Rekabetçi Karşılaştırma
+Mobil,Kalite Arayan,59483,301,75,5368,LATAM,P-102,Yüksek Değerli,0.22541907970653824,Sektör Raporu İndirme
+Sosyal Medya,Scale-up,-1772,806,70,5708,APAC,P-102,Sadık Müşteri,0.28088738581547834,Özel İndirim
+Web,Scale-up,-1772,989,51,4548,EMEA,P-104,Stratejik Hesap,0.11856354803623695,Sektör Raporu İndirme
+E-posta,Fiyat Odaklı,45029,951,43,5491,APAC,P-102,Stratejik Hesap,0.20662834206134806,Özel İndirim
+Mağaza,Kalite Arayan,39119,874,53,5434,APAC,P-201,Yüksek Değerli,0.19700198344019307,Yeni Ürün Lansmanı
+API,Scale-up,42849,1242,100,5983,APAC,P-104,Yeni Kazanım,0.16336234047456477,Sektör Raporu İndirme
+API,Kurumsal,29545,873,37,401,LATAM,P-104,Yüksek Değerli,0.04162626422456167,Sektör Raporu İndirme
+Mobil,Startup,53247,242,59,10343,LATAM,P-104,Yüksek Değerli,0.05947374935445278,Sektör Raporu İndirme
+Partner,Fiyat Odaklı,58891,1768,67,5159,LATAM,P-101,Yeni Kazanım,0.10077038231720217,Sektör Raporu İndirme
+Web,Akademisyen,49451,1749,114,7020,APAC,P-104,Stratejik Hesap,-0.00695168658839157,Yeni Ürün Lansmanı
+Chatbot,Kurumsal,33780,1811,51,2014,LATAM,P-101,Stratejik Hesap,0.2744088364381098,Sadakat Programı
+Partner,Startup,-1772,189,94,4332,LATAM,P-103,Yeni Kazanım,0.19188722266734248,Yeni Ürün Lansmanı
+Partner,Startup,55453,1441,103,3818,APAC,P-104,Churn Riski,0.16034340795332777,Yeni Ürün Lansmanı
+E-posta,Startup,64974,1697,59,9292,LATAM,P-104,Sadık Müşteri,-0.007999999999999997,Sektör Raporu İndirme
+Partner,Kurumsal,52830,536,54,4039,LATAM,P-102,Stratejik Hesap,0.018045591065569966,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,20760,1243,50,7473,LATAM,P-202,Yüksek Değerli,0.16253427470530502,Yeniden Pazarlama
+Sosyal Medya,Fiyat Odaklı,53445,1158,53,3874,APAC,P-102,Yüksek Değerli,0.31902463652780455,Ücretsiz Danışmanlık
+Mağaza,Fiyat Odaklı,57374,2491,90,4379,LATAM,P-202,Churn Riski,0.10730163755663626,Özel İndirim
+Çağrı Merkezi,Startup,72066,2547,69,4908,APAC,P-101,Yeni Kazanım,0.23123881361548262,Yeni Ürün Lansmanı
+Web,Teknoloji Lideri,20835,105,69,8817,APAC,P-202,Churn Riski,0.12465283258764051,Sadakat Programı
+Chatbot,Scale-up,34504,2717,23,706,APAC,P-103,Yüksek Değerli,0.16710172865452314,Sektör Raporu İndirme
+Çağrı Merkezi,Startup,54991,615,29,2174,LATAM,P-104,Sadık Müşteri,0.25907203468329876,Ücretsiz Danışmanlık
+WhatsApp,Teknoloji Lideri,40476,1904,130,559,APAC,P-102,Sadık Müşteri,0.1352781734712859,Yeni Ürün Lansmanı
+Mağaza,Kalite Arayan,15759,1898,55,2757,EMEA,P-103,Churn Riski,0.10797899714863593,Özel İndirim
+Çağrı Merkezi,Akademisyen,47992,560,35,3462,APAC,P-102,Sadık Müşteri,0.2752052226683699,Rekabetçi Karşılaştırma
+Partner,Startup,51444,1573,109,1410,EMEA,P-102,Stratejik Hesap,0.1663337705823893,Yeni Ürün Lansmanı
+Web,Fiyat Odaklı,41119,1164,71,3660,APAC,P-103,Yeni Kazanım,0.24927736291428843,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,43888,1614,81,401,LATAM,P-104,Churn Riski,0.10836418947179625,Yeniden Pazarlama
+Chatbot,Akademisyen,33825,1394,57,2934,EMEA,P-104,Churn Riski,0.2743012334982785,Yeni Ürün Lansmanı
+Çağrı Merkezi,Pazarlama Müdürü,70372,2051,50,8604,LATAM,P-201,Stratejik Hesap,0.18442486145039644,Sadakat Programı
+E-posta,Pazarlama Müdürü,20317,1289,55,6567,APAC,P-202,Churn Riski,0.19720853994320015,Ücretsiz Danışmanlık
+Web,Akademisyen,26911,1123,15,6015,LATAM,P-202,Stratejik Hesap,0.17316119586485135,Ücretsiz Danışmanlık
+API,Pazarlama Müdürü,39499,1983,58,2973,EMEA,P-101,Churn Riski,0.12262434626980892,Sadakat Programı
+API,Kalite Arayan,57762,1632,71,1610,EMEA,P-102,Sadık Müşteri,0.16258651488342032,Rekabetçi Karşılaştırma
+E-posta,Kurumsal,7763,1735,124,2625,APAC,P-103,Yeni Kazanım,0.12761253561730712,Rekabetçi Karşılaştırma
+Web,Scale-up,11699,785,64,5425,EMEA,P-201,Sadık Müşteri,0.23883380985466823,Sektör Raporu İndirme
+Mobil,Akademisyen,-1772,526,-6,7755,APAC,P-202,Yeni Kazanım,0.14661295188050474,Sektör Raporu İndirme
+Web,Akademisyen,39956,851,58,7842,APAC,P-201,Yeni Kazanım,0.0440129665215999,Yeniden Pazarlama
+Partner,Teknoloji Lideri,15739,815,130,7147,LATAM,P-104,Yüksek Değerli,0.029503530455992827,Sektör Raporu İndirme
+Partner,Scale-up,31177,1772,90,3651,LATAM,P-101,Yüksek Değerli,0.025752008326864584,Sektör Raporu İndirme
+Mobil,Pazarlama Müdürü,53184,1901,34,5599,LATAM,P-101,Yeni Kazanım,0.21173912536284178,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,25770,1132,81,4715,EMEA,P-202,Yeni Kazanım,0.07137953848934246,Sektör Raporu İndirme
+Mobil,Kalite Arayan,44135,2211,36,5022,APAC,P-201,Yeni Kazanım,0.18652362191191926,Sektör Raporu İndirme
+Çağrı Merkezi,Scale-up,32970,2168,16,10742,LATAM,P-202,Sadık Müşteri,0.1735534630926235,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,53410,1403,49,1033,LATAM,P-104,Churn Riski,0.15758713782624442,Yeni Ürün Lansmanı
+Chatbot,Startup,49265,678,64,4936,APAC,P-104,Yeni Kazanım,0.1974954960273289,Sektör Raporu İndirme
+Partner,Fiyat Odaklı,24710,2309,-2,8633,LATAM,P-103,Yeni Kazanım,0.175277068170567,Sektör Raporu İndirme
+Web,Scale-up,35720,1196,22,1790,EMEA,P-103,Stratejik Hesap,-0.007999999999999997,Özel İndirim
+Mobil,Scale-up,61229,1323,62,3891,LATAM,P-103,Yeni Kazanım,0.1370491635440415,Özel İndirim
+E-posta,Scale-up,47545,1006,47,4184,APAC,P-103,Stratejik Hesap,0.19644033962136687,Yeniden Pazarlama
+Çağrı Merkezi,Kurumsal,9876,632,75,4965,LATAM,P-202,Yeni Kazanım,0.29283170471750897,Yeni Ürün Lansmanı
+API,Kurumsal,53063,238,20,1457,EMEA,P-101,Churn Riski,0.2964944162095904,Yeniden Pazarlama
+Chatbot,Scale-up,16448,1668,85,7057,EMEA,P-102,Yeni Kazanım,0.05459118468461635,Yeni Ürün Lansmanı
+Çağrı Merkezi,Teknoloji Lideri,68988,704,21,7239,LATAM,P-201,Churn Riski,0.13497883574584224,Sektör Raporu İndirme
+API,Kurumsal,60816,2717,117,6835,LATAM,P-201,Yüksek Değerli,0.03849150302446974,Sadakat Programı
+Mağaza,Kalite Arayan,45368,498,3,3312,LATAM,P-201,Churn Riski,0.2832814280663274,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,42577,382,24,5757,EMEA,P-102,Stratejik Hesap,0.2430625159441021,Yeniden Pazarlama
+Mağaza,Kurumsal,34870,1584,75,3237,EMEA,P-201,Churn Riski,0.19052958705046763,Özel İndirim
+Mobil,Teknoloji Lideri,53545,2278,117,4686,EMEA,P-201,Yeni Kazanım,0.17589509724645405,Ücretsiz Danışmanlık
+API,Scale-up,31467,1281,72,10826,LATAM,P-201,Stratejik Hesap,0.27223542311767346,Yeni Ürün Lansmanı
+Web,Scale-up,44225,1627,80,5780,APAC,P-101,Yeni Kazanım,0.25880561708024347,Yeni Ürün Lansmanı
+Mobil,Startup,57614,-17,62,2501,LATAM,P-104,Yüksek Değerli,0.2545792627033901,Sadakat Programı
+E-posta,Fiyat Odaklı,27448,776,27,5997,APAC,P-102,Churn Riski,0.19894509159812074,Yeni Ürün Lansmanı
+E-posta,Fiyat Odaklı,26303,507,45,2081,APAC,P-101,Sadık Müşteri,0.135018259124919,Ücretsiz Danışmanlık
+Mobil,Kalite Arayan,14138,-52,20,2472,LATAM,P-102,Sadık Müşteri,0.22357043321218195,Özel İndirim
+Web,Kalite Arayan,16871,1317,18,2875,LATAM,P-201,Stratejik Hesap,0.22745066883191645,Yeniden Pazarlama
+WhatsApp,Kalite Arayan,798,-129,75,4400,EMEA,P-103,Sadık Müşteri,0.1475981161461875,Özel İndirim
+API,Teknoloji Lideri,54624,338,23,7930,EMEA,P-103,Yeni Kazanım,0.13485797809130895,Yeniden Pazarlama
+Mobil,Teknoloji Lideri,77329,872,72,7014,EMEA,P-102,Stratejik Hesap,0.25261749847669257,Yeniden Pazarlama
+E-posta,Scale-up,69258,672,17,6872,EMEA,P-103,Yeni Kazanım,0.29472222689660427,Yeniden Pazarlama
+Sosyal Medya,Kurumsal,5055,1507,71,2728,EMEA,P-101,Sadık Müşteri,0.10327588345887201,Sadakat Programı
+API,Teknoloji Lideri,54520,1445,45,4153,APAC,P-103,Stratejik Hesap,0.1418282440170224,Yeniden Pazarlama
+WhatsApp,Fiyat Odaklı,69190,1845,109,6231,LATAM,P-104,Yüksek Değerli,0.1905569684300135,Yeni Ürün Lansmanı
+Chatbot,Pazarlama Müdürü,29657,1749,72,3930,APAC,P-202,Churn Riski,0.2013183591949984,Sadakat Programı
+Sosyal Medya,Kurumsal,41403,2013,103,4824,APAC,P-101,Yüksek Değerli,0.12128447617305717,Yeni Ürün Lansmanı
+Mağaza,Scale-up,-1772,1236,36,6664,APAC,P-102,Sadık Müşteri,0.31212599174593514,Rekabetçi Karşılaştırma
+Mobil,Scale-up,44881,1444,63,4645,EMEA,P-103,Sadık Müşteri,0.1962017472896599,Ücretsiz Danışmanlık
+Partner,Scale-up,16891,1585,28,6114,EMEA,P-103,Yüksek Değerli,0.20487078075644788,Ücretsiz Danışmanlık
+Partner,Fiyat Odaklı,43469,1334,47,9606,EMEA,P-102,Stratejik Hesap,0.3022394808757688,Özel İndirim
+Web,Pazarlama Müdürü,6420,967,52,5097,EMEA,P-101,Churn Riski,0.12709920753623266,Özel İndirim
+Chatbot,Startup,50690,1011,37,8550,EMEA,P-101,Yüksek Değerli,0.1557053424544656,Yeni Ürün Lansmanı
+Web,Scale-up,60824,681,20,6965,APAC,P-202,Yeni Kazanım,0.06330306365882558,Sadakat Programı
+Chatbot,Akademisyen,22790,1524,14,1786,EMEA,P-102,Yüksek Değerli,0.1490486906338676,Sadakat Programı
+Partner,Akademisyen,15347,1173,-6,2719,EMEA,P-103,Yüksek Değerli,0.04461420929743205,Rekabetçi Karşılaştırma
+Mobil,Startup,-1772,786,26,3406,EMEA,P-102,Stratejik Hesap,0.22204144975729775,Ücretsiz Danışmanlık
+Mağaza,Startup,33663,787,82,3351,APAC,P-104,Yüksek Değerli,0.1960352873206464,Ücretsiz Danışmanlık
+Mobil,Scale-up,27031,414,7,5305,APAC,P-202,Sadık Müşteri,0.14074210714682178,Ücretsiz Danışmanlık
+Sosyal Medya,Kalite Arayan,6634,1903,15,7107,EMEA,P-104,Yeni Kazanım,0.15475411769448527,Yeni Ürün Lansmanı
+API,Teknoloji Lideri,48800,1291,122,8743,APAC,P-101,Stratejik Hesap,0.2231215921618827,Sektör Raporu İndirme
+Web,Fiyat Odaklı,29801,650,40,6323,LATAM,P-103,Stratejik Hesap,0.07262555768325134,Ücretsiz Danışmanlık
+Çağrı Merkezi,Teknoloji Lideri,16634,1787,72,4397,LATAM,P-202,Yüksek Değerli,0.17891515190222526,Ücretsiz Danışmanlık
+API,Scale-up,27600,856,83,401,APAC,P-202,Stratejik Hesap,0.21820702503507272,Yeniden Pazarlama
+Çağrı Merkezi,Fiyat Odaklı,61809,280,84,5716,APAC,P-103,Yüksek Değerli,0.021345160877870833,Sektör Raporu İndirme
+Mobil,Scale-up,51954,1932,10,5602,EMEA,P-103,Churn Riski,0.21705115006959116,Ücretsiz Danışmanlık
+Mağaza,Akademisyen,36532,872,53,6003,EMEA,P-104,Yeni Kazanım,0.029928801146737877,Sektör Raporu İndirme
+Sosyal Medya,Kurumsal,52295,959,7,10826,EMEA,P-103,Yüksek Değerli,0.15339208492402848,Sadakat Programı
+WhatsApp,Scale-up,14842,1265,130,8706,APAC,P-201,Stratejik Hesap,0.07043664568176444,Özel İndirim
+Çağrı Merkezi,Startup,39949,2015,7,7542,APAC,P-101,Churn Riski,0.27625038090840687,Yeni Ürün Lansmanı
+API,Fiyat Odaklı,42368,1251,26,3077,LATAM,P-101,Sadık Müşteri,0.07093400313828524,Yeni Ürün Lansmanı
+Sosyal Medya,Fiyat Odaklı,29383,421,26,4225,LATAM,P-104,Churn Riski,0.0318224385896049,Özel İndirim
+E-posta,Akademisyen,48431,1607,11,5293,APAC,P-202,Yüksek Değerli,0.1732978554509396,Sektör Raporu İndirme
+API,Kurumsal,22848,907,107,3554,EMEA,P-103,Yeni Kazanım,0.12990395167937732,Rekabetçi Karşılaştırma
+API,Scale-up,49995,2522,130,6815,EMEA,P-202,Yüksek Değerli,0.04337061101369882,Yeniden Pazarlama
+Mağaza,Scale-up,50880,1236,45,6448,LATAM,P-101,Yeni Kazanım,0.2044290952120163,Yeni Ürün Lansmanı
+Web,Scale-up,-1772,-129,17,2755,LATAM,P-101,Churn Riski,0.004748864620375631,Sektör Raporu İndirme
+Sosyal Medya,Kalite Arayan,64313,1480,-6,8594,LATAM,P-102,Sadık Müşteri,0.08052254078328058,Özel İndirim
+Sosyal Medya,Fiyat Odaklı,-1772,2560,53,5797,APAC,P-202,Yeni Kazanım,0.11709211847958317,Sadakat Programı
+Mobil,Startup,26306,2309,51,1117,APAC,P-102,Stratejik Hesap,0.22635446737445197,Rekabetçi Karşılaştırma
+WhatsApp,Kurumsal,60842,2483,39,5405,LATAM,P-202,Sadık Müşteri,0.2654800829164972,Sektör Raporu İndirme
+Partner,Kurumsal,32592,543,69,6255,LATAM,P-101,Yüksek Değerli,0.25019569455169266,Rekabetçi Karşılaştırma
+Mobil,Kurumsal,8419,1858,75,8022,LATAM,P-202,Sadık Müşteri,0.15056190504540126,Yeni Ürün Lansmanı
+Chatbot,Kurumsal,16256,746,72,4673,EMEA,P-202,Yeni Kazanım,-0.007999999999999997,Ücretsiz Danışmanlık
+Mobil,Akademisyen,60875,1390,51,7652,APAC,P-102,Sadık Müşteri,0.1937235272888873,Sadakat Programı
+Chatbot,Teknoloji Lideri,-1161,371,24,6014,APAC,P-103,Yeni Kazanım,0.2793699184584184,Sektör Raporu İndirme
+Mağaza,Teknoloji Lideri,63023,799,84,2175,APAC,P-102,Stratejik Hesap,0.2605876190301867,Sadakat Programı
+Web,Kalite Arayan,38109,777,62,1919,APAC,P-201,Stratejik Hesap,0.19944237766566164,Yeniden Pazarlama
+API,Kurumsal,14180,1849,91,8405,LATAM,P-103,Yüksek Değerli,0.06836539759882758,Yeni Ürün Lansmanı
+Mobil,Kalite Arayan,26999,1782,88,8592,EMEA,P-104,Sadık Müşteri,0.12105121624271617,Ücretsiz Danışmanlık
+Sosyal Medya,Scale-up,17865,1426,13,6361,EMEA,P-102,Yeni Kazanım,0.3161154305795908,Sadakat Programı
+Mobil,Kurumsal,57494,318,13,9358,LATAM,P-103,Stratejik Hesap,0.05034115065148563,Yeniden Pazarlama
+API,Scale-up,54679,1025,36,8236,LATAM,P-103,Churn Riski,0.07167010423785193,Rekabetçi Karşılaştırma
+Chatbot,Scale-up,3096,730,26,7283,APAC,P-202,Stratejik Hesap,0.23748575886922785,Yeniden Pazarlama
+Partner,Teknoloji Lideri,30777,1829,87,3207,LATAM,P-103,Sadık Müşteri,0.12851927316281544,Özel İndirim
+Mağaza,Teknoloji Lideri,21106,2039,73,9961,APAC,P-202,Yeni Kazanım,0.06897996169653335,Ücretsiz Danışmanlık
+Mağaza,Kalite Arayan,66484,1956,98,6906,EMEA,P-201,Churn Riski,0.28392283985135786,Yeniden Pazarlama
+WhatsApp,Akademisyen,10862,723,75,4550,LATAM,P-104,Churn Riski,0.19929221723798396,Özel İndirim
+Chatbot,Pazarlama Müdürü,73022,-129,68,3828,APAC,P-101,Yüksek Değerli,0.13243449067531288,Özel İndirim
+Partner,Kurumsal,38568,35,102,6192,APAC,P-102,Churn Riski,0.0718340161051305,Ücretsiz Danışmanlık
+Web,Akademisyen,14821,2204,77,1265,APAC,P-104,Yeni Kazanım,0.32512587082115296,Yeniden Pazarlama
+WhatsApp,Kurumsal,25018,964,64,7324,EMEA,P-104,Yüksek Değerli,0.16078041507006938,Yeni Ürün Lansmanı
+Mobil,Scale-up,22402,726,111,3099,APAC,P-202,Stratejik Hesap,0.2735598716766628,Sadakat Programı
+E-posta,Kalite Arayan,12450,2355,65,6483,APAC,P-202,Churn Riski,0.23360544921614215,Ücretsiz Danışmanlık
+Partner,Fiyat Odaklı,41263,2098,51,4203,APAC,P-102,Yüksek Değerli,0.12140066791066353,Rekabetçi Karşılaştırma
+E-posta,Startup,13432,1254,33,4860,EMEA,P-201,Yeni Kazanım,0.12203211224465559,Özel İndirim
+Chatbot,Kurumsal,-1772,1038,85,3602,LATAM,P-102,Stratejik Hesap,0.27744564102643654,Rekabetçi Karşılaştırma
+Mağaza,Teknoloji Lideri,31280,1147,103,5124,LATAM,P-202,Churn Riski,0.2787308623210539,Yeni Ürün Lansmanı
+E-posta,Kalite Arayan,1335,1392,60,10364,LATAM,P-101,Yüksek Değerli,0.013837907434395197,Sektör Raporu İndirme
+Çağrı Merkezi,Akademisyen,23443,2326,105,9075,APAC,P-103,Yeni Kazanım,0.20633006925598674,Özel İndirim
+Sosyal Medya,Teknoloji Lideri,20140,1525,-5,6442,EMEA,P-101,Yeni Kazanım,0.15310491120178799,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,20938,1731,59,5471,APAC,P-201,Churn Riski,0.08075398939958829,Yeni Ürün Lansmanı
+WhatsApp,Startup,81369,2033,60,7693,APAC,P-201,Stratejik Hesap,0.1834824138736963,Ücretsiz Danışmanlık
+API,Pazarlama Müdürü,40455,441,37,8424,LATAM,P-201,Churn Riski,0.05566630291486499,Rekabetçi Karşılaştırma
+Partner,Startup,44431,1751,130,3415,APAC,P-202,Stratejik Hesap,0.12571948949676615,Özel İndirim
+Chatbot,Startup,1892,1037,59,5338,APAC,P-104,Churn Riski,0.09938288650855655,Yeni Ürün Lansmanı
+WhatsApp,Scale-up,25509,-129,47,880,EMEA,P-201,Sadık Müşteri,0.12307519426535718,Sadakat Programı
+E-posta,Kalite Arayan,43798,-129,62,8406,LATAM,P-201,Yeni Kazanım,0.15705013099934848,Yeni Ürün Lansmanı
+Mağaza,Akademisyen,17712,545,-6,10813,APAC,P-202,Churn Riski,0.08216248347394915,Yeniden Pazarlama
+Mobil,Pazarlama Müdürü,58374,1599,36,5741,APAC,P-103,Yüksek Değerli,0.28750884978275465,Sadakat Programı
+Çağrı Merkezi,Teknoloji Lideri,13963,1315,94,401,EMEA,P-202,Churn Riski,0.2018485709907138,Özel İndirim
+API,Kalite Arayan,33243,1363,40,7092,APAC,P-102,Yüksek Değerli,0.3050696322188068,Sadakat Programı
+Mağaza,Scale-up,26938,2565,33,3225,APAC,P-104,Churn Riski,0.15002202040081108,Rekabetçi Karşılaştırma
+Mobil,Teknoloji Lideri,42726,374,105,3841,LATAM,P-201,Yüksek Değerli,0.11918848393572562,Ücretsiz Danışmanlık
+WhatsApp,Kurumsal,25792,1219,106,7137,LATAM,P-201,Yeni Kazanım,0.3022023207945861,Yeniden Pazarlama
+API,Teknoloji Lideri,33569,1444,79,6186,EMEA,P-104,Churn Riski,0.11686672537539741,Yeniden Pazarlama
+Partner,Teknoloji Lideri,34300,736,46,4288,LATAM,P-202,Yeni Kazanım,0.14857739070943568,Sadakat Programı
+E-posta,Pazarlama Müdürü,23816,1257,53,3876,APAC,P-102,Churn Riski,0.21983612378240494,Rekabetçi Karşılaştırma
+Mağaza,Akademisyen,49475,149,34,5857,LATAM,P-202,Stratejik Hesap,0.06454021427372636,Sektör Raporu İndirme
+Sosyal Medya,Kalite Arayan,44284,2196,28,4489,LATAM,P-202,Yüksek Değerli,0.219141833715618,Sektör Raporu İndirme
+E-posta,Akademisyen,37404,774,26,2701,APAC,P-103,Yeni Kazanım,0.20899267976166752,Yeniden Pazarlama
+E-posta,Startup,30211,2619,40,4686,LATAM,P-202,Churn Riski,0.2634063449937506,Yeniden Pazarlama
+E-posta,Kurumsal,56028,1215,26,6404,APAC,P-202,Churn Riski,0.23332075665110094,Rekabetçi Karşılaştırma
+API,Pazarlama Müdürü,34306,1937,8,5081,EMEA,P-104,Sadık Müşteri,0.26583782729156713,Yeni Ürün Lansmanı
+Chatbot,Pazarlama Müdürü,32815,1201,69,1924,EMEA,P-103,Sadık Müşteri,0.15396103379057943,Sektör Raporu İndirme
+Partner,Kurumsal,41471,1216,69,8063,LATAM,P-202,Sadık Müşteri,0.09429063828248717,Sadakat Programı
+Partner,Kalite Arayan,74965,840,119,401,EMEA,P-103,Churn Riski,0.32799999999999996,Ücretsiz Danışmanlık
+API,Akademisyen,11067,1318,39,4395,EMEA,P-104,Yüksek Değerli,0.0416183412995237,Sektör Raporu İndirme
+Mobil,Scale-up,55466,1454,71,3951,APAC,P-104,Sadık Müşteri,0.049565093250314746,Yeniden Pazarlama
+Partner,Pazarlama Müdürü,-565,704,72,5915,LATAM,P-202,Stratejik Hesap,0.2075474969731743,Yeni Ürün Lansmanı
+Web,Fiyat Odaklı,43840,1152,53,6971,LATAM,P-103,Stratejik Hesap,0.2916183238038111,Yeniden Pazarlama
+Mağaza,Teknoloji Lideri,72409,822,86,8415,APAC,P-101,Yüksek Değerli,0.17775568990105187,Yeni Ürün Lansmanı
+Sosyal Medya,Kurumsal,49550,2717,87,3715,LATAM,P-104,Yüksek Değerli,0.24198749402374148,Yeni Ürün Lansmanı
+Çağrı Merkezi,Fiyat Odaklı,42858,1176,72,7035,APAC,P-104,Yeni Kazanım,0.0044074861770301565,Yeni Ürün Lansmanı
+Mobil,Startup,27476,2289,53,6036,EMEA,P-102,Sadık Müşteri,0.1230947316095361,Yeniden Pazarlama
+Mobil,Kalite Arayan,39922,1104,49,1162,LATAM,P-201,Churn Riski,0.01407335069028784,Yeni Ürün Lansmanı
+Partner,Kurumsal,33965,1414,15,10393,EMEA,P-101,Yeni Kazanım,0.22462432496736218,Sadakat Programı
+Çağrı Merkezi,Pazarlama Müdürü,22731,338,34,1859,LATAM,P-102,Stratejik Hesap,0.039989392707853746,Yeni Ürün Lansmanı
+Çağrı Merkezi,Scale-up,33169,933,40,6608,APAC,P-104,Yüksek Değerli,0.06135992520842112,Sektör Raporu İndirme
+API,Kalite Arayan,43442,1380,23,6532,EMEA,P-202,Yüksek Değerli,0.20349388072762334,Rekabetçi Karşılaştırma
+Mobil,Akademisyen,23126,2316,76,6240,APAC,P-104,Sadık Müşteri,0.24694680262557894,Yeni Ürün Lansmanı
+API,Startup,22304,1388,102,4272,APAC,P-102,Yüksek Değerli,0.15011021623478424,Sektör Raporu İndirme
+API,Akademisyen,10648,2179,31,7650,LATAM,P-103,Stratejik Hesap,0.20794763757943807,Rekabetçi Karşılaştırma
+Sosyal Medya,Kurumsal,47489,1673,71,1548,LATAM,P-101,Sadık Müşteri,0.2053788236552664,Ücretsiz Danışmanlık
+Mobil,Startup,50742,2344,26,5368,APAC,P-201,Churn Riski,0.14563175415592045,Yeniden Pazarlama
+Mobil,Kurumsal,44143,1197,51,4095,APAC,P-202,Yeni Kazanım,0.07588497642478288,Özel İndirim
+E-posta,Kalite Arayan,59576,2717,38,3805,APAC,P-101,Yüksek Değerli,0.2075287265489311,Özel İndirim
+Sosyal Medya,Akademisyen,41117,907,82,6632,APAC,P-202,Yüksek Değerli,0.2113524217742594,Sektör Raporu İndirme
+Mobil,Pazarlama Müdürü,47516,716,38,8289,APAC,P-102,Sadık Müşteri,0.23363645317650142,Yeni Ürün Lansmanı
+Mağaza,Akademisyen,45661,414,95,4659,LATAM,P-201,Stratejik Hesap,0.18747395959512203,Yeni Ürün Lansmanı
+Mobil,Akademisyen,37342,2717,53,7531,APAC,P-202,Yüksek Değerli,0.07003140099244401,Rekabetçi Karşılaştırma
+Sosyal Medya,Kurumsal,28100,1795,39,5663,APAC,P-102,Stratejik Hesap,0.2174796637858814,Yeniden Pazarlama
+Web,Teknoloji Lideri,81880,1010,19,3254,LATAM,P-104,Yeni Kazanım,0.1626104489508255,Yeni Ürün Lansmanı
+Chatbot,Teknoloji Lideri,29759,2087,70,4877,EMEA,P-103,Sadık Müşteri,0.12442794975107171,Ücretsiz Danışmanlık
+Web,Pazarlama Müdürü,25258,1705,91,4771,APAC,P-102,Sadık Müşteri,0.13934868208044013,Sadakat Programı
+Mobil,Pazarlama Müdürü,48400,2575,70,3756,APAC,P-202,Yüksek Değerli,0.10796691865024696,Yeni Ürün Lansmanı
+Mobil,Pazarlama Müdürü,44567,184,130,6631,APAC,P-104,Yüksek Değerli,0.2332255119373413,Yeni Ürün Lansmanı
+Partner,Teknoloji Lideri,9711,1057,109,6136,EMEA,P-103,Stratejik Hesap,0.05023127289678557,Sektör Raporu İndirme
+Web,Akademisyen,62890,923,51,1471,APAC,P-202,Churn Riski,0.08391398694970616,Özel İndirim
+Mağaza,Scale-up,37286,-106,50,1315,APAC,P-104,Sadık Müşteri,0.1366408384011307,Sektör Raporu İndirme
+Sosyal Medya,Startup,15894,1959,77,6621,LATAM,P-103,Yüksek Değerli,0.2907271171123577,Rekabetçi Karşılaştırma
+Sosyal Medya,Fiyat Odaklı,64281,1053,33,3452,APAC,P-102,Yüksek Değerli,0.24634840760968693,Yeni Ürün Lansmanı
+WhatsApp,Scale-up,52433,1740,101,6308,APAC,P-104,Yüksek Değerli,0.03256403379666237,Sektör Raporu İndirme
+Partner,Pazarlama Müdürü,12662,2717,73,7532,APAC,P-201,Yüksek Değerli,0.2699125354760614,Sektör Raporu İndirme
+Çağrı Merkezi,Teknoloji Lideri,76661,997,70,2288,LATAM,P-103,Yüksek Değerli,0.2697596907538178,Sektör Raporu İndirme
+Partner,Scale-up,53130,951,84,1929,LATAM,P-201,Stratejik Hesap,0.06959445869103176,Sektör Raporu İndirme
+Çağrı Merkezi,Teknoloji Lideri,39054,1318,119,9815,LATAM,P-104,Stratejik Hesap,-0.007999999999999997,Özel İndirim
+API,Scale-up,72727,1909,67,6434,EMEA,P-202,Yüksek Değerli,0.15699118400592238,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,42620,852,57,4464,APAC,P-201,Churn Riski,0.25175376439293573,Özel İndirim
+Chatbot,Kalite Arayan,38677,808,112,3149,EMEA,P-201,Sadık Müşteri,0.28894323795952437,Yeni Ürün Lansmanı
+Partner,Scale-up,25375,1956,94,4231,EMEA,P-104,Churn Riski,0.09364360711359614,Ücretsiz Danışmanlık
+Chatbot,Kurumsal,51511,1495,50,2493,EMEA,P-102,Stratejik Hesap,0.3016917592859673,Sektör Raporu İndirme
+Partner,Startup,49296,-129,61,7793,EMEA,P-201,Stratejik Hesap,-0.007999999999999997,Ücretsiz Danışmanlık
+Sosyal Medya,Kalite Arayan,39577,404,68,3551,LATAM,P-101,Stratejik Hesap,0.13352522183512233,Yeni Ürün Lansmanı
+Web,Pazarlama Müdürü,22647,2259,73,8330,APAC,P-104,Yeni Kazanım,0.12962571220885533,Sadakat Programı
+Mağaza,Scale-up,42002,1511,15,4512,LATAM,P-201,Stratejik Hesap,0.25412651461987334,Sadakat Programı
+Mobil,Pazarlama Müdürü,37800,719,9,2870,APAC,P-201,Yeni Kazanım,0.26570489137041986,Rekabetçi Karşılaştırma
+Partner,Akademisyen,11211,1121,31,4446,LATAM,P-201,Yeni Kazanım,0.23841162200332083,Rekabetçi Karşılaştırma
+E-posta,Kalite Arayan,8301,1246,29,401,APAC,P-101,Churn Riski,0.05559068791036058,Yeni Ürün Lansmanı
+E-posta,Akademisyen,51159,1738,39,5227,APAC,P-103,Yüksek Değerli,0.23114529350012747,Ücretsiz Danışmanlık
+E-posta,Pazarlama Müdürü,-1772,313,83,5101,EMEA,P-103,Yüksek Değerli,0.20309859683231707,Yeniden Pazarlama
+WhatsApp,Teknoloji Lideri,43590,665,56,7644,LATAM,P-104,Yüksek Değerli,0.030153132002914806,Rekabetçi Karşılaştırma
+Sosyal Medya,Akademisyen,29209,1423,68,715,LATAM,P-102,Stratejik Hesap,-0.001241172534791335,Yeniden Pazarlama
+API,Fiyat Odaklı,66794,1169,20,8505,APAC,P-104,Churn Riski,0.2450561405225946,Yeniden Pazarlama
+Mağaza,Pazarlama Müdürü,28886,1626,46,7633,LATAM,P-201,Churn Riski,0.14843403241246225,Özel İndirim
+E-posta,Kurumsal,53144,401,81,8736,EMEA,P-101,Yüksek Değerli,0.0607758524265999,Yeni Ürün Lansmanı
+Web,Kalite Arayan,30917,1480,81,5401,LATAM,P-102,Stratejik Hesap,0.1462072350420093,Özel İndirim
+Web,Fiyat Odaklı,41662,1980,37,8127,LATAM,P-104,Sadık Müşteri,0.19159673109800004,Yeniden Pazarlama
+Çağrı Merkezi,Akademisyen,54772,1568,67,1776,LATAM,P-202,Yeni Kazanım,0.15614802274229833,Özel İndirim
+API,Kurumsal,29536,1332,130,7358,APAC,P-102,Churn Riski,0.039612226903080305,Rekabetçi Karşılaştırma
+Sosyal Medya,Kurumsal,60236,1172,61,3565,EMEA,P-103,Yüksek Değerli,0.3122875144895719,Ücretsiz Danışmanlık
+Partner,Pazarlama Müdürü,18360,669,38,1316,EMEA,P-102,Yeni Kazanım,0.24237730726204956,Yeniden Pazarlama
+Mobil,Akademisyen,45467,1188,55,2663,LATAM,P-102,Sadık Müşteri,0.13611694613945047,Yeni Ürün Lansmanı
+Web,Scale-up,58681,2094,64,5550,LATAM,P-201,Stratejik Hesap,0.13931228732952425,Yeni Ürün Lansmanı
+Partner,Kalite Arayan,53156,1156,56,3429,LATAM,P-104,Stratejik Hesap,0.1912355202772979,Yeni Ürün Lansmanı
+Mobil,Kalite Arayan,79591,632,60,6497,LATAM,P-202,Churn Riski,0.07311535102029447,Ücretsiz Danışmanlık
+Web,Fiyat Odaklı,23205,902,13,915,EMEA,P-103,Yeni Kazanım,0.1883155747110899,Sektör Raporu İndirme
+Mağaza,Kalite Arayan,10250,1374,29,401,EMEA,P-103,Stratejik Hesap,0.05716267491705075,Yeniden Pazarlama
+API,Startup,18347,983,56,9043,LATAM,P-101,Stratejik Hesap,0.1571250336109937,Yeniden Pazarlama
+WhatsApp,Startup,53164,1567,56,7846,LATAM,P-101,Stratejik Hesap,0.07002572256580061,Sadakat Programı
+Web,Startup,49745,1593,42,2854,LATAM,P-202,Yüksek Değerli,0.0740305301085795,Yeni Ürün Lansmanı
+Partner,Kurumsal,41420,1842,55,5528,APAC,P-202,Yüksek Değerli,0.2932632047120336,Yeniden Pazarlama
+Partner,Kurumsal,15641,2206,63,8141,LATAM,P-102,Sadık Müşteri,0.1674179594117891,Sektör Raporu İndirme
+Partner,Scale-up,55404,1915,91,6607,EMEA,P-104,Stratejik Hesap,0.17917204790787986,Yeni Ürün Lansmanı
+API,Pazarlama Müdürü,13500,602,58,5915,LATAM,P-202,Churn Riski,0.0031718654686756498,Sadakat Programı
+E-posta,Scale-up,63653,623,75,8335,APAC,P-103,Yüksek Değerli,0.11536419281162215,Yeni Ürün Lansmanı
+API,Scale-up,81880,1186,43,3669,EMEA,P-102,Yeni Kazanım,0.19930460273285155,Özel İndirim
+Çağrı Merkezi,Pazarlama Müdürü,46979,930,81,5616,EMEA,P-202,Yüksek Değerli,0.17811941792006894,Ücretsiz Danışmanlık
+Partner,Akademisyen,51537,463,74,5490,APAC,P-202,Yüksek Değerli,-0.007999999999999997,Rekabetçi Karşılaştırma
+Sosyal Medya,Scale-up,28898,937,90,4839,LATAM,P-103,Stratejik Hesap,0.1791507443028565,Ücretsiz Danışmanlık
+Chatbot,Fiyat Odaklı,1181,914,85,4540,LATAM,P-104,Sadık Müşteri,0.1917964437061362,Özel İndirim
+WhatsApp,Fiyat Odaklı,26587,780,81,5722,EMEA,P-102,Stratejik Hesap,0.2645515018251675,Sektör Raporu İndirme
+WhatsApp,Scale-up,16273,1022,58,5624,APAC,P-202,Yeni Kazanım,0.11074528118319557,Sektör Raporu İndirme
+WhatsApp,Teknoloji Lideri,8823,2039,69,2857,APAC,P-102,Churn Riski,-0.007999999999999997,Özel İndirim
+Chatbot,Akademisyen,75507,1373,97,7585,LATAM,P-102,Yeni Kazanım,0.08365342630943827,Ücretsiz Danışmanlık
+Chatbot,Startup,45009,2717,39,3041,APAC,P-201,Yeni Kazanım,0.07569781001102693,Ücretsiz Danışmanlık
+Mobil,Fiyat Odaklı,47257,1353,40,4978,LATAM,P-101,Stratejik Hesap,0.22115775679411956,Yeniden Pazarlama
+Partner,Teknoloji Lideri,32766,1040,67,4781,EMEA,P-103,Stratejik Hesap,-0.007999999999999997,Yeniden Pazarlama
+Sosyal Medya,Startup,35631,1240,75,6451,APAC,P-201,Churn Riski,0.12715514316027904,Sektör Raporu İndirme
+Çağrı Merkezi,Teknoloji Lideri,59563,1412,33,401,LATAM,P-104,Yüksek Değerli,0.2758179843410392,Yeni Ürün Lansmanı
+Sosyal Medya,Akademisyen,38588,1533,59,7813,EMEA,P-104,Churn Riski,0.1632921122164683,Sektör Raporu İndirme
+API,Kalite Arayan,50434,2650,58,3806,LATAM,P-202,Churn Riski,0.23381829363267276,Yeni Ürün Lansmanı
+Partner,Scale-up,35144,662,-6,8654,LATAM,P-202,Yeni Kazanım,0.032488079882290216,Ücretsiz Danışmanlık
+Partner,Teknoloji Lideri,32069,1822,54,4314,LATAM,P-103,Yüksek Değerli,0.03564582404926489,Özel İndirim
+Mağaza,Akademisyen,9666,1379,56,5411,APAC,P-101,Stratejik Hesap,0.2767259903429407,Ücretsiz Danışmanlık
+Chatbot,Pazarlama Müdürü,-1772,168,56,10427,APAC,P-104,Yüksek Değerli,0.1707486787716935,Özel İndirim
+Çağrı Merkezi,Kalite Arayan,33765,1762,109,4827,LATAM,P-102,Yüksek Değerli,0.17091200398403267,Yeni Ürün Lansmanı
+WhatsApp,Kalite Arayan,40457,2100,20,8702,LATAM,P-102,Yüksek Değerli,0.07402506907358215,Yeni Ürün Lansmanı
+WhatsApp,Teknoloji Lideri,12208,654,33,5636,APAC,P-103,Yüksek Değerli,0.17071428151786636,Özel İndirim
+E-posta,Teknoloji Lideri,38543,1231,-6,6597,APAC,P-103,Stratejik Hesap,0.07182110772425984,Rekabetçi Karşılaştırma
+E-posta,Startup,40399,63,45,5715,EMEA,P-104,Yeni Kazanım,0.25686579996413506,Özel İndirim
+Web,Scale-up,-1772,381,48,7703,APAC,P-102,Yüksek Değerli,0.32799999999999996,Özel İndirim
+Mobil,Fiyat Odaklı,20014,1950,44,3784,EMEA,P-201,Yeni Kazanım,0.20110752382352953,Özel İndirim
+Mağaza,Pazarlama Müdürü,47837,920,99,3021,LATAM,P-104,Stratejik Hesap,0.1123543215481262,Özel İndirim
+Mağaza,Teknoloji Lideri,47412,483,90,3904,LATAM,P-104,Stratejik Hesap,-0.007999999999999997,Özel İndirim
+Mobil,Fiyat Odaklı,14994,1393,64,5791,APAC,P-201,Yüksek Değerli,0.029103713807442005,Özel İndirim
+Mağaza,Scale-up,42602,882,49,4972,APAC,P-103,Churn Riski,0.2860558797084569,Yeni Ürün Lansmanı
+WhatsApp,Akademisyen,60780,917,96,7351,LATAM,P-104,Yeni Kazanım,0.08108169693949432,Yeni Ürün Lansmanı
+E-posta,Kurumsal,55618,1740,61,8870,EMEA,P-104,Stratejik Hesap,0.13330436611748733,Sektör Raporu İndirme
+Çağrı Merkezi,Kurumsal,37263,447,34,3042,APAC,P-202,Yüksek Değerli,0.21470224302485577,Ücretsiz Danışmanlık
+Çağrı Merkezi,Pazarlama Müdürü,29422,621,3,3660,LATAM,P-202,Sadık Müşteri,0.2802992682918899,Özel İndirim
+Sosyal Medya,Pazarlama Müdürü,26027,1342,46,1866,LATAM,P-202,Yüksek Değerli,0.1468882212471683,Sektör Raporu İndirme
+Çağrı Merkezi,Kalite Arayan,49111,1897,87,10725,APAC,P-202,Sadık Müşteri,0.1306207205893288,Yeniden Pazarlama
+Chatbot,Kalite Arayan,43373,2080,130,6314,LATAM,P-102,Yüksek Değerli,0.16840117525346565,Özel İndirim
+Çağrı Merkezi,Kurumsal,52511,785,63,6762,APAC,P-103,Yeni Kazanım,0.11293405715364684,Yeniden Pazarlama
+Mağaza,Teknoloji Lideri,42043,1875,35,2111,LATAM,P-104,Yüksek Değerli,0.1172030962986657,Rekabetçi Karşılaştırma
+Çağrı Merkezi,Startup,56495,704,21,5533,APAC,P-103,Churn Riski,0.19539145389819293,Yeniden Pazarlama
+Mobil,Kalite Arayan,41259,2480,80,6837,LATAM,P-103,Sadık Müşteri,0.17741782838487646,Sektör Raporu İndirme
+WhatsApp,Akademisyen,55778,466,2,4890,APAC,P-202,Churn Riski,0.32799999999999996,Sektör Raporu İndirme
+E-posta,Kurumsal,57591,2141,80,8285,LATAM,P-103,Yeni Kazanım,0.19753068464005621,Yeniden Pazarlama
+E-posta,Akademisyen,22341,791,89,10826,LATAM,P-101,Stratejik Hesap,0.254032003429164,Yeni Ürün Lansmanı
+Chatbot,Teknoloji Lideri,1224,2607,76,3116,EMEA,P-202,Churn Riski,0.07774273896421145,Yeniden Pazarlama
+API,Pazarlama Müdürü,71744,1640,54,2924,LATAM,P-202,Churn Riski,0.20437690806649067,Sektör Raporu İndirme
+WhatsApp,Akademisyen,44668,546,80,3293,EMEA,P-202,Yeni Kazanım,0.10537114840658135,Yeniden Pazarlama
+API,Startup,3195,882,67,9641,APAC,P-202,Stratejik Hesap,0.1940884310328985,Özel İndirim
+Partner,Fiyat Odaklı,24249,1769,35,8200,APAC,P-104,Yeni Kazanım,0.21733485513121878,Yeni Ürün Lansmanı
+Mağaza,Fiyat Odaklı,55509,1953,124,5190,APAC,P-201,Churn Riski,0.16667573267169503,Sektör Raporu İndirme
+Chatbot,Akademisyen,33384,1189,49,5629,LATAM,P-202,Yeni Kazanım,0.32799999999999996,Yeni Ürün Lansmanı
+Çağrı Merkezi,Akademisyen,28494,1268,87,3449,LATAM,P-104,Stratejik Hesap,0.2759912486179722,Sadakat Programı
+Mağaza,Startup,68743,1753,-6,7810,EMEA,P-102,Stratejik Hesap,0.2561023095144315,Özel İndirim
+Sosyal Medya,Startup,17233,1327,104,4565,LATAM,P-201,Yüksek Değerli,0.2233452645758962,Sadakat Programı
+API,Kurumsal,22475,357,111,4871,LATAM,P-104,Churn Riski,0.3025945877982539,Sadakat Programı
+Partner,Fiyat Odaklı,43716,684,62,7092,APAC,P-202,Yeni Kazanım,0.04873567748284642,Yeniden Pazarlama
+Mağaza,Teknoloji Lideri,47484,1397,80,5055,APAC,P-104,Yeni Kazanım,0.27141459294358705,Özel İndirim
+WhatsApp,Fiyat Odaklı,49712,2064,80,4935,EMEA,P-201,Yüksek Değerli,0.08409179858244804,Yeniden Pazarlama
+E-posta,Teknoloji Lideri,58441,2337,40,5563,APAC,P-102,Yeni Kazanım,0.11795508242657739,Rekabetçi Karşılaştırma
+Partner,Teknoloji Lideri,43446,1768,80,7568,APAC,P-101,Churn Riski,0.20725117927802428,Sektör Raporu İndirme
+Sosyal Medya,Kurumsal,49565,1433,34,9744,EMEA,P-201,Churn Riski,0.2605423858559812,Sektör Raporu İndirme
+Sosyal Medya,Teknoloji Lideri,33814,1747,41,7032,EMEA,P-202,Churn Riski,0.07121515639236868,Sadakat Programı
+Chatbot,Teknoloji Lideri,40587,784,99,7589,LATAM,P-201,Yüksek Değerli,0.1220635428685733,Rekabetçi Karşılaştırma
+WhatsApp,Teknoloji Lideri,41531,1133,94,5025,LATAM,P-104,Churn Riski,0.17045650990827377,Sadakat Programı
+Web,Akademisyen,43794,677,37,3727,EMEA,P-102,Yüksek Değerli,0.1479369403877436,Yeni Ürün Lansmanı
+E-posta,Startup,55523,388,36,7207,APAC,P-102,Churn Riski,0.23046415158296485,Yeniden Pazarlama
+Mobil,Teknoloji Lideri,50949,1464,39,5973,LATAM,P-201,Sadık Müşteri,0.32799999999999996,Yeniden Pazarlama
+Chatbot,Pazarlama Müdürü,40199,1363,86,1900,LATAM,P-104,Sadık Müşteri,0.19598166186216598,Sektör Raporu İndirme
+Web,Fiyat Odaklı,22244,1705,27,4697,EMEA,P-102,Sadık Müşteri,0.10440221403996193,Sektör Raporu İndirme
+E-posta,Scale-up,40692,1609,73,5324,EMEA,P-103,Churn Riski,0.05987742433327976,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,38679,1402,86,4231,LATAM,P-102,Sadık Müşteri,0.1369199727820195,Özel İndirim
+WhatsApp,Fiyat Odaklı,43333,1616,58,9322,APAC,P-101,Yüksek Değerli,0.08813681548480093,Yeniden Pazarlama
+Sosyal Medya,Fiyat Odaklı,81880,1208,95,6762,LATAM,P-104,Sadık Müşteri,0.19980732425613734,Özel İndirim
+Partner,Kurumsal,28248,1518,51,9045,APAC,P-103,Stratejik Hesap,0.19857558857012697,Rekabetçi Karşılaştırma
+API,Fiyat Odaklı,48153,743,54,6209,EMEA,P-201,Yüksek Değerli,0.12598023520666446,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,61749,1489,28,5744,APAC,P-201,Churn Riski,0.3201720435973468,Sektör Raporu İndirme
+API,Akademisyen,41330,1692,96,3142,APAC,P-102,Sadık Müşteri,0.10438231346887077,Yeniden Pazarlama
+WhatsApp,Startup,81880,782,35,5566,EMEA,P-103,Yeni Kazanım,0.15324640207007262,Yeni Ürün Lansmanı
+WhatsApp,Scale-up,31314,1273,73,5569,LATAM,P-102,Stratejik Hesap,0.213420125310972,Özel İndirim
+Web,Startup,46087,813,59,2042,EMEA,P-103,Yeni Kazanım,0.23348022632741294,Sektör Raporu İndirme
+WhatsApp,Kurumsal,22461,879,26,4157,APAC,P-202,Yeni Kazanım,0.2640608529523874,Yeni Ürün Lansmanı
+Chatbot,Startup,31872,472,41,4710,EMEA,P-104,Churn Riski,0.19670950899302456,Sadakat Programı
+Sosyal Medya,Kurumsal,44506,2098,108,6593,APAC,P-101,Sadık Müşteri,0.24608126069983632,Özel İndirim
+Web,Akademisyen,57075,1962,68,6715,APAC,P-202,Yüksek Değerli,0.10996180640272087,Rekabetçi Karşılaştırma
+Sosyal Medya,Scale-up,45982,1603,27,4050,LATAM,P-201,Stratejik Hesap,0.23554476421038523,Sektör Raporu İndirme
+API,Scale-up,65761,2579,72,6734,APAC,P-101,Churn Riski,0.23448558289987165,Sadakat Programı
+Chatbot,Startup,37270,1108,56,5071,LATAM,P-103,Yeni Kazanım,0.28272629586917486,Yeniden Pazarlama
+Mobil,Teknoloji Lideri,32279,2717,130,401,APAC,P-202,Sadık Müşteri,0.0303751081694357,Yeniden Pazarlama
+API,Teknoloji Lideri,81880,1082,71,4297,APAC,P-104,Yüksek Değerli,0.09075976187041428,Rekabetçi Karşılaştırma
+API,Scale-up,47563,1411,48,8293,EMEA,P-201,Yüksek Değerli,0.22801378595262228,Rekabetçi Karşılaştırma
+Mobil,Scale-up,24130,967,109,1238,APAC,P-102,Yüksek Değerli,-0.007999999999999997,Sektör Raporu İndirme
+Partner,Fiyat Odaklı,24661,1491,-1,5824,LATAM,P-104,Sadık Müşteri,0.20174727114092947,Yeni Ürün Lansmanı
+Mağaza,Akademisyen,19434,1806,64,9587,EMEA,P-104,Yeni Kazanım,0.24678657650183466,Yeniden Pazarlama
+Sosyal Medya,Kalite Arayan,58974,1160,128,3592,APAC,P-201,Yüksek Değerli,0.11700034389920497,Özel İndirim
+Mağaza,Teknoloji Lideri,31602,2446,57,5541,EMEA,P-104,Stratejik Hesap,0.12859615629452167,Rekabetçi Karşılaştırma
+Chatbot,Pazarlama Müdürü,41948,1400,3,2203,APAC,P-103,Stratejik Hesap,0.07751649702248707,Sektör Raporu İndirme
+API,Kurumsal,37932,1421,48,9694,LATAM,P-103,Yüksek Değerli,0.12134946048460694,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,54659,619,110,5323,APAC,P-103,Stratejik Hesap,0.12364812345518958,Özel İndirim
+API,Fiyat Odaklı,21452,1522,74,5655,EMEA,P-101,Churn Riski,0.10855516836874547,Özel İndirim
+API,Kalite Arayan,16638,1146,33,8997,LATAM,P-101,Churn Riski,0.10420535568676229,Sektör Raporu İndirme
+Web,Fiyat Odaklı,43988,823,38,7226,LATAM,P-201,Yüksek Değerli,0.14122316157845938,Ücretsiz Danışmanlık
+E-posta,Scale-up,51913,709,42,3298,EMEA,P-103,Yeni Kazanım,0.14026339380905478,Sadakat Programı
+Chatbot,Scale-up,46265,2717,73,3882,APAC,P-104,Yüksek Değerli,0.31138125204600964,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,22237,1058,106,6801,EMEA,P-103,Yüksek Değerli,0.13145215971722446,Ücretsiz Danışmanlık
+Web,Scale-up,53523,246,97,3941,EMEA,P-202,Sadık Müşteri,0.19001893346075566,Ücretsiz Danışmanlık
+Web,Startup,23617,762,77,401,EMEA,P-202,Yeni Kazanım,0.11696007024972938,Ücretsiz Danışmanlık
+Sosyal Medya,Kurumsal,28295,1202,16,5400,EMEA,P-201,Yüksek Değerli,0.11595165554989614,Rekabetçi Karşılaştırma
+WhatsApp,Kurumsal,19407,1609,16,1753,EMEA,P-103,Churn Riski,0.02752468204588651,Ücretsiz Danışmanlık
+Mobil,Fiyat Odaklı,66645,1615,79,9666,APAC,P-104,Sadık Müşteri,0.038074944953577744,Ücretsiz Danışmanlık
+Mobil,Startup,52596,1698,16,5988,EMEA,P-101,Yüksek Değerli,0.06697760562322357,Yeni Ürün Lansmanı
+Mobil,Teknoloji Lideri,51998,799,54,3223,EMEA,P-104,Stratejik Hesap,0.17729133377557132,Özel İndirim
+Sosyal Medya,Teknoloji Lideri,65510,1469,71,3750,LATAM,P-103,Yüksek Değerli,0.24808502848353314,Yeni Ürün Lansmanı
+Web,Pazarlama Müdürü,81880,641,23,707,APAC,P-101,Churn Riski,0.020996898454067936,Yeni Ürün Lansmanı
+Sosyal Medya,Kurumsal,3305,816,27,2726,EMEA,P-104,Yüksek Değerli,0.11916573108008843,Sektör Raporu İndirme
+Mağaza,Scale-up,23733,613,58,8133,APAC,P-102,Sadık Müşteri,0.054294502159028396,Ücretsiz Danışmanlık
+Mağaza,Akademisyen,26304,429,78,10826,LATAM,P-104,Yüksek Değerli,0.1417568203519254,Sadakat Programı
+WhatsApp,Startup,21367,1961,97,7392,LATAM,P-201,Churn Riski,0.24805296928527992,Özel İndirim
+Sosyal Medya,Fiyat Odaklı,16595,1706,82,5301,APAC,P-102,Yüksek Değerli,0.12727206949665892,Rekabetçi Karşılaştırma
+Chatbot,Kurumsal,32963,1902,64,4432,EMEA,P-102,Sadık Müşteri,0.1589508242119106,Sektör Raporu İndirme
+Chatbot,Akademisyen,13670,1264,36,3092,APAC,P-102,Churn Riski,0.2781526840264694,Ücretsiz Danışmanlık
+API,Scale-up,46318,1766,25,10800,EMEA,P-103,Sadık Müşteri,0.19904195025728194,Sadakat Programı
+Chatbot,Kurumsal,40356,39,44,5054,EMEA,P-201,Stratejik Hesap,0.10242744163520291,Sektör Raporu İndirme
+Sosyal Medya,Akademisyen,49389,1824,75,10826,APAC,P-103,Yüksek Değerli,0.17532559374894577,Rekabetçi Karşılaştırma
+Mağaza,Kurumsal,49951,1358,73,9097,EMEA,P-102,Yeni Kazanım,0.0970765561348042,Ücretsiz Danışmanlık
+E-posta,Pazarlama Müdürü,51956,1664,-6,1087,APAC,P-102,Yeni Kazanım,0.19607377967836426,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,31412,1496,35,3834,EMEA,P-202,Yüksek Değerli,0.20359818607629465,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,81880,566,102,3826,EMEA,P-102,Churn Riski,0.05427316504776668,Yeniden Pazarlama
+API,Scale-up,44201,218,64,5332,APAC,P-104,Yüksek Değerli,0.17661332932523513,Yeni Ürün Lansmanı
+Partner,Fiyat Odaklı,81,753,13,5382,EMEA,P-202,Churn Riski,0.15339376861676718,Yeniden Pazarlama
+Mobil,Pazarlama Müdürü,18178,1622,130,10826,LATAM,P-103,Stratejik Hesap,0.2059252961858079,Yeniden Pazarlama
+Chatbot,Scale-up,2647,1707,60,2783,LATAM,P-201,Yeni Kazanım,0.2286647147228137,Sektör Raporu İndirme
+Mobil,Fiyat Odaklı,39633,307,74,6121,EMEA,P-101,Yeni Kazanım,0.2005926043472701,Rekabetçi Karşılaştırma
+Chatbot,Kurumsal,36705,570,75,7111,LATAM,P-102,Yüksek Değerli,0.13866987656482246,Sektör Raporu İndirme
+Web,Kurumsal,29412,745,49,5532,LATAM,P-202,Yüksek Değerli,0.23675428194357995,Rekabetçi Karşılaştırma
+Mağaza,Kalite Arayan,81579,994,37,5817,APAC,P-103,Churn Riski,0.09346628021076342,Ücretsiz Danışmanlık
+WhatsApp,Teknoloji Lideri,50819,311,130,2866,LATAM,P-103,Stratejik Hesap,0.05797259513316211,Yeni Ürün Lansmanı
+Chatbot,Scale-up,54546,270,95,5808,EMEA,P-102,Churn Riski,-0.007999999999999997,Yeniden Pazarlama
+Mağaza,Pazarlama Müdürü,19678,678,89,6843,APAC,P-101,Yeni Kazanım,0.15715622847158345,Sadakat Programı
+API,Scale-up,18246,1296,81,6373,LATAM,P-201,Yeni Kazanım,0.09755269650439763,Ücretsiz Danışmanlık
+Chatbot,Pazarlama Müdürü,40043,434,27,6993,APAC,P-202,Churn Riski,0.1942709695046811,Sadakat Programı
+E-posta,Scale-up,42908,1158,104,9146,EMEA,P-101,Sadık Müşteri,0.00635686862821444,Yeniden Pazarlama
+WhatsApp,Teknoloji Lideri,211,1957,33,7930,LATAM,P-102,Stratejik Hesap,0.11138403283505573,Özel İndirim
+Chatbot,Scale-up,35475,352,71,5718,LATAM,P-202,Sadık Müşteri,0.20002309110610436,Özel İndirim
+Çağrı Merkezi,Akademisyen,39564,1097,6,2541,APAC,P-102,Stratejik Hesap,0.08103058906268698,Sadakat Programı
+Chatbot,Scale-up,34741,1934,-6,4003,LATAM,P-202,Churn Riski,0.19518336112286316,Yeni Ürün Lansmanı
+Partner,Teknoloji Lideri,22154,953,72,4975,EMEA,P-201,Stratejik Hesap,0.11853544905837658,Sadakat Programı
+Partner,Fiyat Odaklı,27916,847,34,6181,LATAM,P-202,Churn Riski,0.1601175554176473,Sektör Raporu İndirme
+Chatbot,Akademisyen,35547,2029,-6,4313,LATAM,P-104,Stratejik Hesap,0.20992955574455363,Rekabetçi Karşılaştırma
+WhatsApp,Akademisyen,41179,1029,79,3145,EMEA,P-102,Churn Riski,0.23829845763819202,Ücretsiz Danışmanlık
+E-posta,Teknoloji Lideri,51993,1989,130,2499,LATAM,P-101,Sadık Müşteri,0.1700567502429767,Ücretsiz Danışmanlık
+Chatbot,Akademisyen,62010,1529,108,1316,LATAM,P-104,Sadık Müşteri,0.09815048404224526,Sektör Raporu İndirme
+Çağrı Merkezi,Scale-up,33075,1004,53,4935,APAC,P-102,Churn Riski,0.12638710861058558,Rekabetçi Karşılaştırma
+Sosyal Medya,Pazarlama Müdürü,29671,1564,62,1780,APAC,P-103,Yüksek Değerli,0.21324503603452244,Yeniden Pazarlama
+Çağrı Merkezi,Scale-up,48477,1455,91,2979,EMEA,P-101,Sadık Müşteri,0.08171138134927754,Sektör Raporu İndirme
+Çağrı Merkezi,Fiyat Odaklı,52121,1932,99,4529,EMEA,P-102,Churn Riski,0.14859527206272555,Ücretsiz Danışmanlık
+Mobil,Kalite Arayan,30133,864,50,2122,EMEA,P-202,Stratejik Hesap,0.13211062121971492,Özel İndirim
+API,Teknoloji Lideri,55899,1265,62,6506,EMEA,P-201,Stratejik Hesap,0.15452106153518608,Sektör Raporu İndirme
+Mobil,Teknoloji Lideri,59879,1195,71,7428,LATAM,P-103,Yüksek Değerli,0.08266095800967936,Özel İndirim
+Web,Teknoloji Lideri,66446,1716,80,4132,APAC,P-202,Sadık Müşteri,0.015818724727005767,Sektör Raporu İndirme
+API,Pazarlama Müdürü,76685,540,57,4419,LATAM,P-102,Stratejik Hesap,0.20402672408276826,Ücretsiz Danışmanlık
+Sosyal Medya,Teknoloji Lideri,21039,1929,57,6909,EMEA,P-202,Stratejik Hesap,0.23919753317861464,Özel İndirim
+Mağaza,Fiyat Odaklı,39561,1555,108,3711,EMEA,P-102,Churn Riski,0.020559796074688108,Özel İndirim
+Chatbot,Startup,39506,341,102,3536,LATAM,P-202,Churn Riski,0.19198422894775177,Rekabetçi Karşılaştırma
+Çağrı Merkezi,Fiyat Odaklı,37205,2059,77,8594,LATAM,P-103,Churn Riski,0.2486410220623577,Ücretsiz Danışmanlık
+Mobil,Kurumsal,25608,2717,119,7795,EMEA,P-103,Yeni Kazanım,0.20998928895789187,Yeniden Pazarlama
+Chatbot,Kalite Arayan,8011,1919,48,7073,EMEA,P-103,Yeni Kazanım,0.1296685853920896,Özel İndirim
+Mobil,Teknoloji Lideri,41218,2208,116,7901,EMEA,P-101,Sadık Müşteri,0.08787929554456061,Yeni Ürün Lansmanı
+Sosyal Medya,Akademisyen,23102,1295,80,483,LATAM,P-104,Churn Riski,0.16914340203768102,Yeniden Pazarlama
+API,Akademisyen,41078,107,130,8996,APAC,P-102,Stratejik Hesap,0.1823749864442318,Özel İndirim
+API,Kalite Arayan,22561,-17,21,6538,LATAM,P-102,Sadık Müşteri,0.17031971300040508,Sektör Raporu İndirme
+Çağrı Merkezi,Pazarlama Müdürü,16131,1411,38,8119,APAC,P-104,Stratejik Hesap,0.14843123000888706,Sektör Raporu İndirme
+Chatbot,Startup,44198,834,75,6525,EMEA,P-103,Churn Riski,0.07684111343401583,Sadakat Programı
+WhatsApp,Scale-up,42444,615,75,5661,LATAM,P-202,Yeni Kazanım,0.19624878771009713,Yeniden Pazarlama
+Mağaza,Kalite Arayan,51457,1195,127,4832,LATAM,P-104,Churn Riski,0.20006946226367245,Yeni Ürün Lansmanı
+Mobil,Kurumsal,81880,1656,39,6474,APAC,P-102,Churn Riski,0.1786497585254732,Yeni Ürün Lansmanı
+Çağrı Merkezi,Kurumsal,45103,249,92,4739,LATAM,P-201,Yeni Kazanım,0.1715243185469853,Yeniden Pazarlama
+WhatsApp,Kalite Arayan,49475,932,100,7754,LATAM,P-101,Stratejik Hesap,0.2959226477775998,Özel İndirim
+API,Akademisyen,16596,2264,85,1482,APAC,P-201,Yüksek Değerli,0.1131925724627342,Özel İndirim
+Web,Akademisyen,12191,506,29,4152,EMEA,P-103,Stratejik Hesap,0.2643669257141026,Ücretsiz Danışmanlık
+Chatbot,Pazarlama Müdürü,72572,1829,109,10761,LATAM,P-103,Yeni Kazanım,0.10449517781164924,Yeniden Pazarlama
+Partner,Teknoloji Lideri,19838,907,103,3936,LATAM,P-103,Churn Riski,0.2506849829582776,Ücretsiz Danışmanlık
+API,Akademisyen,17303,1609,81,4926,APAC,P-201,Sadık Müşteri,0.2605540768018977,Yeni Ürün Lansmanı
+Mağaza,Scale-up,38446,1984,68,3280,LATAM,P-101,Yüksek Değerli,0.13947437955325157,Özel İndirim
+Mobil,Teknoloji Lideri,37371,1742,69,6394,EMEA,P-101,Churn Riski,0.29447211800042117,Ücretsiz Danışmanlık
+E-posta,Fiyat Odaklı,20279,1856,59,3654,EMEA,P-202,Yüksek Değerli,0.1999252053451272,Yeni Ürün Lansmanı
+Partner,Pazarlama Müdürü,32852,454,83,5062,APAC,P-201,Stratejik Hesap,0.0931323581189324,Rekabetçi Karşılaştırma
+Partner,Akademisyen,65135,1995,62,7705,EMEA,P-102,Churn Riski,0.13304087880938664,Özel İndirim
+WhatsApp,Akademisyen,22310,657,33,3750,EMEA,P-201,Yüksek Değerli,0.2525737945535341,Yeniden Pazarlama
+Mobil,Akademisyen,9945,1414,26,7551,APAC,P-102,Stratejik Hesap,0.2359400088535032,Ücretsiz Danışmanlık
+Mobil,Pazarlama Müdürü,59101,1413,36,7637,APAC,P-103,Stratejik Hesap,0.07879335065585887,Ücretsiz Danışmanlık
+Mağaza,Kalite Arayan,49626,1567,69,8232,APAC,P-103,Sadık Müşteri,0.1516737303173079,Yeni Ürün Lansmanı
+Sosyal Medya,Kalite Arayan,26212,1466,60,5895,EMEA,P-101,Sadık Müşteri,0.17886399789147062,Yeniden Pazarlama
+Web,Akademisyen,5979,663,68,10826,APAC,P-102,Yüksek Değerli,0.12245542003000176,Özel İndirim
+WhatsApp,Akademisyen,23601,319,78,8231,LATAM,P-202,Yüksek Değerli,0.32799999999999996,Sadakat Programı
+Sosyal Medya,Kurumsal,38117,1831,40,6366,EMEA,P-202,Stratejik Hesap,0.18125484520218055,Ücretsiz Danışmanlık
+Web,Kurumsal,63795,1364,111,3297,EMEA,P-202,Stratejik Hesap,0.15781688848899295,Ücretsiz Danışmanlık
+Web,Kurumsal,17458,2019,52,5288,LATAM,P-101,Churn Riski,0.25718155164043177,Ücretsiz Danışmanlık
+Mağaza,Pazarlama Müdürü,37490,1207,47,9181,EMEA,P-103,Yüksek Değerli,0.13375026667583254,Sektör Raporu İndirme
+Chatbot,Kurumsal,53474,281,77,9905,APAC,P-103,Churn Riski,0.24263190478706131,Yeni Ürün Lansmanı
+Partner,Akademisyen,-1772,1895,-1,9314,EMEA,P-201,Yüksek Değerli,0.030430919373690718,Sektör Raporu İndirme
+Mağaza,Akademisyen,61020,985,35,7542,APAC,P-102,Yeni Kazanım,0.1267349241813748,Sadakat Programı
+E-posta,Akademisyen,14389,1470,94,2327,APAC,P-103,Stratejik Hesap,0.24593512583610302,Rekabetçi Karşılaştırma
+API,Teknoloji Lideri,46254,797,3,6781,EMEA,P-103,Yüksek Değerli,0.28727236428127423,Sadakat Programı
+Mağaza,Scale-up,44459,2356,99,2363,APAC,P-202,Stratejik Hesap,0.10138007568314406,Yeni Ürün Lansmanı
+Çağrı Merkezi,Startup,62088,641,112,1735,APAC,P-202,Stratejik Hesap,0.09213692175043806,Ücretsiz Danışmanlık
+Mağaza,Akademisyen,50860,1008,49,6147,LATAM,P-103,Yüksek Değerli,0.207731397978,Ücretsiz Danışmanlık
+Web,Scale-up,-1772,1310,71,6873,APAC,P-202,Yüksek Değerli,0.11329925277701328,Yeniden Pazarlama
+Çağrı Merkezi,Kurumsal,22756,494,99,7844,APAC,P-201,Sadık Müşteri,0.14141566729620944,Yeniden Pazarlama
+Sosyal Medya,Startup,42176,1462,45,6806,LATAM,P-201,Churn Riski,0.23223883604697143,Özel İndirim
+API,Scale-up,35166,2334,90,6894,EMEA,P-101,Stratejik Hesap,0.11956033148056383,Özel İndirim
+Chatbot,Fiyat Odaklı,49317,904,39,3020,EMEA,P-102,Stratejik Hesap,0.006817070729959768,Ücretsiz Danışmanlık
+Chatbot,Kalite Arayan,55877,1506,45,5268,APAC,P-202,Sadık Müşteri,0.059514435210731007,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,52070,-129,34,1684,LATAM,P-101,Yeni Kazanım,0.16350970420285682,Ücretsiz Danışmanlık
+Mobil,Pazarlama Müdürü,34760,1211,73,416,EMEA,P-201,Sadık Müşteri,0.014908195311101768,Yeni Ürün Lansmanı
+Çağrı Merkezi,Teknoloji Lideri,421,1024,100,7429,APAC,P-102,Stratejik Hesap,0.1391484255034507,Yeni Ürün Lansmanı
+API,Kalite Arayan,29685,680,55,3611,APAC,P-202,Churn Riski,0.05229510883355498,Ücretsiz Danışmanlık
+Web,Akademisyen,48029,1973,18,7766,APAC,P-202,Stratejik Hesap,0.2928044332556336,Yeniden Pazarlama
+Partner,Kalite Arayan,16325,1015,25,8368,LATAM,P-102,Sadık Müşteri,0.32799999999999996,Sadakat Programı
+WhatsApp,Pazarlama Müdürü,52551,1116,75,3953,APAC,P-102,Yeni Kazanım,0.07878092070825216,Sektör Raporu İndirme
+E-posta,Teknoloji Lideri,58381,981,123,7044,EMEA,P-103,Sadık Müşteri,0.18308679854334026,Yeni Ürün Lansmanı
+Chatbot,Teknoloji Lideri,41938,-67,74,3846,EMEA,P-101,Churn Riski,0.08653815747392311,Yeni Ürün Lansmanı
+Partner,Pazarlama Müdürü,-1772,467,48,819,APAC,P-104,Sadık Müşteri,0.13818424310786345,Özel İndirim
+Web,Kurumsal,12377,1891,87,5851,LATAM,P-104,Yeni Kazanım,0.3057761041836822,Yeniden Pazarlama
+Mobil,Teknoloji Lideri,78955,-129,53,4333,APAC,P-202,Sadık Müşteri,0.12570099198583795,Yeniden Pazarlama
+WhatsApp,Startup,27769,716,48,4411,APAC,P-201,Sadık Müşteri,0.14003072862513838,Sektör Raporu İndirme
+API,Fiyat Odaklı,-1772,965,29,10584,EMEA,P-201,Stratejik Hesap,0.08795600875345788,Yeniden Pazarlama
+Web,Kurumsal,65258,2423,109,1636,LATAM,P-103,Stratejik Hesap,0.2536388664779292,Ücretsiz Danışmanlık
+WhatsApp,Kurumsal,39549,1760,-6,6514,EMEA,P-104,Yüksek Değerli,-0.007999999999999997,Sektör Raporu İndirme
+Mobil,Teknoloji Lideri,62517,858,88,2994,LATAM,P-104,Churn Riski,0.12759610918613012,Yeni Ürün Lansmanı
+WhatsApp,Startup,45096,2125,46,7857,APAC,P-201,Sadık Müşteri,0.15908018990649267,Özel İndirim
+WhatsApp,Akademisyen,48917,733,47,6299,LATAM,P-202,Yeni Kazanım,0.11028154379413968,Sektör Raporu İndirme
+Web,Fiyat Odaklı,46906,1924,118,6505,APAC,P-201,Yeni Kazanım,0.23121878409707441,Ücretsiz Danışmanlık
+WhatsApp,Akademisyen,53944,313,37,3121,EMEA,P-102,Yüksek Değerli,0.2580680814460087,Yeni Ürün Lansmanı
+Partner,Kurumsal,81880,1967,38,3579,EMEA,P-103,Churn Riski,0.050713175966606835,Ücretsiz Danışmanlık
+Partner,Scale-up,59699,961,57,7905,APAC,P-103,Yüksek Değerli,0.32799999999999996,Yeniden Pazarlama
+Web,Scale-up,6017,538,75,10061,LATAM,P-202,Yeni Kazanım,0.04982322959146496,Sektör Raporu İndirme
+E-posta,Startup,48666,1090,46,6763,LATAM,P-202,Stratejik Hesap,0.2649376990728539,Yeniden Pazarlama
+E-posta,Kurumsal,63286,1426,8,3242,EMEA,P-102,Yeni Kazanım,0.1746047415473477,Sadakat Programı
+Mağaza,Kurumsal,64574,901,32,6402,APAC,P-201,Yüksek Değerli,0.12276505565513302,Yeniden Pazarlama
+Mobil,Kalite Arayan,30292,1614,104,10826,APAC,P-103,Stratejik Hesap,0.1302478990148173,Sadakat Programı
+Partner,Kalite Arayan,63779,841,64,5798,APAC,P-101,Sadık Müşteri,0.1600616740734804,Sadakat Programı
+Chatbot,Fiyat Odaklı,58788,1659,76,9272,LATAM,P-103,Yüksek Değerli,0.1792522730463737,Sektör Raporu İndirme
+Partner,Scale-up,81880,1538,52,3644,LATAM,P-104,Yeni Kazanım,0.08973084808352273,Yeniden Pazarlama
+Mobil,Pazarlama Müdürü,23488,1196,39,5428,APAC,P-101,Stratejik Hesap,0.1441632447285923,Sektör Raporu İndirme
+Web,Fiyat Odaklı,28592,937,118,7119,LATAM,P-201,Churn Riski,0.10158813047537223,Sadakat Programı
+API,Akademisyen,32827,1340,55,6551,LATAM,P-104,Churn Riski,0.06633895872638138,Ücretsiz Danışmanlık
+E-posta,Teknoloji Lideri,28954,1612,46,3577,APAC,P-104,Yeni Kazanım,0.09788860739190526,Ücretsiz Danışmanlık
+WhatsApp,Fiyat Odaklı,20542,2640,98,3467,EMEA,P-103,Stratejik Hesap,0.07150087677269229,Yeni Ürün Lansmanı
+API,Kurumsal,-1772,1876,37,8061,LATAM,P-103,Sadık Müşteri,0.12939216678430973,Rekabetçi Karşılaştırma
+Web,Kurumsal,30122,1901,41,8581,LATAM,P-102,Sadık Müşteri,0.19702508862806334,Yeni Ürün Lansmanı
+Web,Kalite Arayan,47040,2717,62,9400,LATAM,P-103,Yüksek Değerli,0.17229507440556535,Yeni Ürün Lansmanı
+Web,Pazarlama Müdürü,28891,1588,61,10146,APAC,P-202,Sadık Müşteri,0.31933041066033374,Yeniden Pazarlama
+Mobil,Akademisyen,79990,1567,70,5880,EMEA,P-202,Yeni Kazanım,-0.007999999999999997,Sektör Raporu İndirme
+Web,Akademisyen,39550,1716,130,4741,LATAM,P-101,Churn Riski,0.19994940508032435,Rekabetçi Karşılaştırma
+Partner,Akademisyen,66432,551,73,8988,LATAM,P-201,Sadık Müşteri,0.1632292708242867,Özel İndirim
+WhatsApp,Teknoloji Lideri,44769,935,-6,7358,EMEA,P-201,Yüksek Değerli,0.22742119545097317,Yeniden Pazarlama
+API,Startup,56656,893,72,3025,EMEA,P-104,Yüksek Değerli,0.21955197342091123,Sektör Raporu İndirme
+Partner,Fiyat Odaklı,45144,1678,62,2894,EMEA,P-103,Yüksek Değerli,0.14963240453557392,Özel İndirim
+API,Scale-up,68068,1119,63,6793,APAC,P-103,Yeni Kazanım,0.17641517064197051,Ücretsiz Danışmanlık
+E-posta,Scale-up,40445,1331,70,5083,APAC,P-104,Churn Riski,0.10369840135502123,Yeniden Pazarlama
+E-posta,Fiyat Odaklı,49707,1977,60,5468,LATAM,P-104,Yüksek Değerli,0.21139876913741562,Sektör Raporu İndirme
+Partner,Teknoloji Lideri,46976,1824,59,8277,LATAM,P-202,Sadık Müşteri,0.01368242886184684,Ücretsiz Danışmanlık
+E-posta,Kurumsal,33203,1127,82,7476,LATAM,P-102,Churn Riski,0.224339991101273,Sadakat Programı
+Web,Kurumsal,47789,781,43,8934,EMEA,P-102,Sadık Müşteri,0.1608818192216813,Özel İndirim
+WhatsApp,Pazarlama Müdürü,81880,2010,29,600,APAC,P-202,Yeni Kazanım,0.12408491120319831,Yeni Ürün Lansmanı
+Partner,Scale-up,33579,1764,130,6183,APAC,P-202,Churn Riski,0.14427483262700047,Özel İndirim
+API,Pazarlama Müdürü,48094,144,37,7311,LATAM,P-102,Churn Riski,0.15009212062999755,Yeniden Pazarlama
+API,Akademisyen,65732,1024,65,1635,APAC,P-104,Yeni Kazanım,0.26562567133045756,Rekabetçi Karşılaştırma
+Mobil,Pazarlama Müdürü,63260,1350,11,3862,LATAM,P-101,Churn Riski,0.32799999999999996,Sektör Raporu İndirme
+Chatbot,Teknoloji Lideri,39515,1767,65,3388,EMEA,P-102,Churn Riski,0.25948347970280966,Yeniden Pazarlama
+Partner,Kurumsal,-1772,1856,30,5591,LATAM,P-201,Yeni Kazanım,0.11787681732406552,Sektör Raporu İndirme
+WhatsApp,Kurumsal,50140,1430,46,9696,EMEA,P-201,Yeni Kazanım,0.21267601137839373,Yeniden Pazarlama
+Partner,Scale-up,-1772,1635,96,10705,LATAM,P-103,Stratejik Hesap,0.2161303052579288,Yeniden Pazarlama
+Partner,Teknoloji Lideri,70196,1281,77,3455,EMEA,P-104,Stratejik Hesap,0.08933372908011913,Ücretsiz Danışmanlık
+Mağaza,Scale-up,42834,779,80,6882,APAC,P-102,Yeni Kazanım,0.0627099622233359,Özel İndirim
+Web,Akademisyen,60302,1059,1,6964,EMEA,P-104,Stratejik Hesap,0.15770038418528506,Rekabetçi Karşılaştırma
+Mağaza,Teknoloji Lideri,20287,1250,123,6526,EMEA,P-103,Stratejik Hesap,0.22678956923020105,Sektör Raporu İndirme
+E-posta,Kalite Arayan,6603,1214,21,6555,APAC,P-101,Yeni Kazanım,0.03486697368018632,Yeni Ürün Lansmanı
+Mobil,Akademisyen,44755,-46,113,6312,LATAM,P-101,Stratejik Hesap,0.10553641563715563,Sektör Raporu İndirme
+Mobil,Fiyat Odaklı,38561,967,96,9849,EMEA,P-103,Stratejik Hesap,0.20814429487012753,Sektör Raporu İndirme
+WhatsApp,Kalite Arayan,28926,1275,81,8353,APAC,P-202,Yüksek Değerli,0.1660296307624601,Yeniden Pazarlama
+Sosyal Medya,Teknoloji Lideri,41050,1046,32,2827,EMEA,P-103,Stratejik Hesap,0.27506268500183534,Rekabetçi Karşılaştırma
+Sosyal Medya,Pazarlama Müdürü,81880,1069,66,7569,EMEA,P-201,Stratejik Hesap,0.05076648550321704,Sadakat Programı
+Chatbot,Fiyat Odaklı,56827,1569,45,7816,EMEA,P-104,Yüksek Değerli,0.32799999999999996,Yeni Ürün Lansmanı
+Sosyal Medya,Pazarlama Müdürü,61350,503,62,6341,LATAM,P-103,Yüksek Değerli,0.040722246098416945,Rekabetçi Karşılaştırma
+WhatsApp,Akademisyen,57025,130,53,8427,LATAM,P-201,Sadık Müşteri,0.0017612013851797947,Ücretsiz Danışmanlık
+Web,Akademisyen,70397,1000,-6,6017,EMEA,P-202,Yüksek Değerli,0.15804687770683087,Yeniden Pazarlama
+Partner,Teknoloji Lideri,35269,1757,99,6048,LATAM,P-102,Churn Riski,0.07273162475259654,Ücretsiz Danışmanlık
+Mağaza,Kurumsal,-1772,2385,58,5846,APAC,P-102,Yüksek Değerli,0.1596457950621227,Yeni Ürün Lansmanı
+Mobil,Kalite Arayan,35300,1769,45,401,APAC,P-102,Churn Riski,0.15687178294779683,Yeni Ürün Lansmanı
+Partner,Kalite Arayan,56348,238,42,5330,EMEA,P-102,Sadık Müşteri,0.1471906557247281,Sadakat Programı
+Chatbot,Teknoloji Lideri,18863,1079,73,3828,LATAM,P-202,Yüksek Değerli,0.09589766012465344,Ücretsiz Danışmanlık
+Web,Startup,35557,1412,31,2504,APAC,P-102,Yüksek Değerli,0.19703946564309305,Yeniden Pazarlama
+Mobil,Scale-up,24713,1358,-6,9201,APAC,P-101,Sadık Müşteri,0.1375479548491474,Sektör Raporu İndirme
+Web,Fiyat Odaklı,70872,1604,75,6824,EMEA,P-102,Churn Riski,0.2502657066483765,Sadakat Programı
+E-posta,Teknoloji Lideri,55037,613,79,5460,LATAM,P-101,Churn Riski,0.14841238115139865,Sektör Raporu İndirme
+Web,Kalite Arayan,52977,1281,54,4092,EMEA,P-102,Sadık Müşteri,0.08620153634387452,Sadakat Programı
+Chatbot,Fiyat Odaklı,52347,1523,22,6293,EMEA,P-201,Stratejik Hesap,0.028846197549435876,Rekabetçi Karşılaştırma
+Sosyal Medya,Teknoloji Lideri,38485,1799,64,8070,EMEA,P-202,Sadık Müşteri,0.14906781064772515,Sektör Raporu İndirme
+API,Teknoloji Lideri,43425,689,12,3423,EMEA,P-201,Sadık Müşteri,0.06204323296173829,Özel İndirim
+Chatbot,Fiyat Odaklı,14331,1002,27,5524,APAC,P-202,Yeni Kazanım,0.055637345120916434,Özel İndirim
+WhatsApp,Teknoloji Lideri,-1772,-129,36,7754,LATAM,P-103,Churn Riski,0.20455935185374283,Özel İndirim
+Sosyal Medya,Kurumsal,42426,814,90,588,APAC,P-103,Sadık Müşteri,0.021710363999007387,Sektör Raporu İndirme
+Web,Kalite Arayan,46085,880,49,5389,EMEA,P-103,Sadık Müşteri,0.27473902906066494,Yeni Ürün Lansmanı
+Web,Kurumsal,64712,544,46,4439,APAC,P-101,Churn Riski,0.17538913907087492,Yeniden Pazarlama
+WhatsApp,Akademisyen,72330,1350,127,5194,LATAM,P-101,Yeni Kazanım,0.15924228297184145,Ücretsiz Danışmanlık
+Web,Kurumsal,72302,1199,73,4254,EMEA,P-201,Yüksek Değerli,0.08063954434572007,Özel İndirim
+Web,Teknoloji Lideri,18269,-129,73,5888,APAC,P-103,Yeni Kazanım,0.22335209457778776,Özel İndirim
+E-posta,Kalite Arayan,31856,1384,49,10452,EMEA,P-101,Stratejik Hesap,0.16248957274686412,Ücretsiz Danışmanlık
+Partner,Akademisyen,49375,606,41,4708,APAC,P-201,Stratejik Hesap,0.10829694368151298,Yeni Ürün Lansmanı
+Mağaza,Scale-up,81880,1568,-6,6281,LATAM,P-202,Churn Riski,0.17857063975280588,Yeni Ürün Lansmanı
+Chatbot,Scale-up,70410,365,94,10634,LATAM,P-102,Yeni Kazanım,0.029236869624288786,Özel İndirim
+Mağaza,Kalite Arayan,62821,1258,76,4130,LATAM,P-104,Stratejik Hesap,0.03300139326856985,Ücretsiz Danışmanlık
+Mobil,Teknoloji Lideri,31109,1045,55,10173,LATAM,P-103,Churn Riski,0.07386378556934951,Özel İndirim
+Çağrı Merkezi,Fiyat Odaklı,20685,1443,57,5549,EMEA,P-102,Churn Riski,0.19044545583954522,Yeni Ürün Lansmanı
+Web,Startup,55867,1322,86,10090,APAC,P-201,Sadık Müşteri,0.16246154103064772,Sektör Raporu İndirme
+Chatbot,Fiyat Odaklı,16110,1064,9,7453,LATAM,P-103,Churn Riski,0.24592789534577741,Sadakat Programı
+Mobil,Kalite Arayan,34251,192,41,6321,EMEA,P-102,Stratejik Hesap,0.08974389660880142,Yeniden Pazarlama
+Çağrı Merkezi,Fiyat Odaklı,36853,232,23,5368,EMEA,P-102,Sadık Müşteri,0.20830421991689402,Yeni Ürün Lansmanı
+API,Kalite Arayan,72784,840,121,3941,APAC,P-201,Yüksek Değerli,0.1536874773202952,Ücretsiz Danışmanlık
+Sosyal Medya,Teknoloji Lideri,31805,1232,91,5730,EMEA,P-101,Stratejik Hesap,0.08791508397645169,Ücretsiz Danışmanlık
+Mağaza,Startup,-1772,823,-6,7829,APAC,P-201,Yüksek Değerli,0.19328365496759367,Sadakat Programı
+Sosyal Medya,Kurumsal,49882,1663,10,5502,LATAM,P-104,Yeni Kazanım,0.1574837594251784,Sadakat Programı
+Chatbot,Kurumsal,24561,1047,57,4727,LATAM,P-104,Yeni Kazanım,0.11281655025093734,Özel İndirim
+E-posta,Fiyat Odaklı,40165,581,45,4895,EMEA,P-104,Yüksek Değerli,0.16605148210117604,Yeni Ürün Lansmanı
+WhatsApp,Kalite Arayan,37444,1048,17,8072,APAC,P-102,Stratejik Hesap,0.15244529662779704,Sektör Raporu İndirme
+Partner,Startup,33509,1391,127,8667,APAC,P-103,Stratejik Hesap,0.150529043380544,Rekabetçi Karşılaştırma
+Sosyal Medya,Kurumsal,55897,1458,72,3831,EMEA,P-104,Yeni Kazanım,0.1299919864296138,Sektör Raporu İndirme
+Mağaza,Kurumsal,7016,2515,77,3827,APAC,P-104,Yüksek Değerli,0.059207924002616166,Sadakat Programı
+Mobil,Akademisyen,28390,782,38,6505,LATAM,P-102,Stratejik Hesap,0.16865059663383158,Ücretsiz Danışmanlık
+E-posta,Akademisyen,53661,1187,86,9440,EMEA,P-201,Yeni Kazanım,0.09904650730634222,Yeni Ürün Lansmanı
+API,Akademisyen,26348,1527,48,8464,LATAM,P-104,Churn Riski,0.08178473233079285,Ücretsiz Danışmanlık
+Sosyal Medya,Teknoloji Lideri,5418,1221,52,2337,APAC,P-202,Stratejik Hesap,0.14362703210685132,Özel İndirim
+Çağrı Merkezi,Teknoloji Lideri,53335,897,82,4861,APAC,P-103,Churn Riski,0.22094498677906907,Yeni Ürün Lansmanı
+Mağaza,Startup,62899,183,6,3158,EMEA,P-103,Stratejik Hesap,0.17744336949818665,Sektör Raporu İndirme
+Sosyal Medya,Kurumsal,38322,890,115,4852,LATAM,P-202,Yüksek Değerli,0.1205883518941353,Özel İndirim
+Sosyal Medya,Kalite Arayan,-1772,507,67,9636,APAC,P-102,Yeni Kazanım,0.11739927293672096,Yeni Ürün Lansmanı
+WhatsApp,Pazarlama Müdürü,54122,63,104,1900,APAC,P-103,Yüksek Değerli,0.21315444147738352,Sektör Raporu İndirme
+E-posta,Teknoloji Lideri,4344,696,25,1399,APAC,P-103,Churn Riski,-0.007999999999999997,Özel İndirim
+WhatsApp,Teknoloji Lideri,45766,525,30,3418,EMEA,P-202,Sadık Müşteri,0.22596916492848543,Özel İndirim
+Mağaza,Scale-up,20596,1634,22,6270,APAC,P-201,Sadık Müşteri,0.014067959300105098,Ücretsiz Danışmanlık
+API,Kalite Arayan,14865,1646,70,7122,APAC,P-201,Sadık Müşteri,0.05044598565622964,Sadakat Programı
+Mobil,Scale-up,29970,622,63,6654,LATAM,P-102,Sadık Müşteri,0.12192703213805767,Sadakat Programı
+Mobil,Kurumsal,35412,1060,46,8540,APAC,P-103,Yüksek Değerli,0.32799999999999996,Sektör Raporu İndirme
+Mağaza,Kalite Arayan,25714,-27,27,1030,APAC,P-103,Stratejik Hesap,0.295777477056137,Yeni Ürün Lansmanı
+Sosyal Medya,Kalite Arayan,51655,901,18,8573,EMEA,P-103,Churn Riski,0.2187605350017062,Özel İndirim
+WhatsApp,Scale-up,29883,1509,60,4738,EMEA,P-102,Churn Riski,0.1910019135455691,Yeniden Pazarlama
+Mağaza,Teknoloji Lideri,59892,1798,45,7405,APAC,P-103,Yeni Kazanım,0.014999113470238717,Rekabetçi Karşılaştırma
+API,Teknoloji Lideri,45184,752,38,2154,LATAM,P-202,Sadık Müşteri,0.17515448487483976,Ücretsiz Danışmanlık
+Mağaza,Teknoloji Lideri,24591,1953,113,5549,APAC,P-101,Churn Riski,0.11915425171633373,Sektör Raporu İndirme
+Mobil,Scale-up,21049,206,58,6140,APAC,P-102,Churn Riski,0.09793956183930547,Ücretsiz Danışmanlık
+Mobil,Kurumsal,4604,388,104,8489,LATAM,P-201,Yeni Kazanım,0.17499940316150112,Ücretsiz Danışmanlık
+API,Kalite Arayan,45385,1720,43,1485,LATAM,P-103,Churn Riski,0.12535026958724413,Sadakat Programı
+Mobil,Kurumsal,31808,2374,69,5614,EMEA,P-202,Yüksek Değerli,0.2316752100982529,Yeniden Pazarlama
+API,Pazarlama Müdürü,-1772,1573,59,2763,EMEA,P-101,Churn Riski,0.009154789526245405,Sadakat Programı
+E-posta,Scale-up,27997,1210,4,6828,APAC,P-102,Churn Riski,0.1686701105362608,Yeni Ürün Lansmanı
+Web,Startup,20310,-129,109,7522,EMEA,P-104,Yüksek Değerli,0.09298761140586886,Özel İndirim
+Çağrı Merkezi,Pazarlama Müdürü,72421,-129,57,8825,LATAM,P-101,Yeni Kazanım,0.1302265691939683,Sadakat Programı
+WhatsApp,Fiyat Odaklı,3441,1325,86,4169,APAC,P-102,Yüksek Değerli,0.18688379814538902,Sektör Raporu İndirme
+Mağaza,Kalite Arayan,8942,994,36,7905,EMEA,P-202,Stratejik Hesap,0.07409209404056476,Yeni Ürün Lansmanı
+Chatbot,Akademisyen,62623,485,56,9014,APAC,P-102,Sadık Müşteri,0.17574734106291867,Rekabetçi Karşılaştırma
+WhatsApp,Teknoloji Lideri,67815,1282,32,1337,LATAM,P-103,Stratejik Hesap,0.14587675463079625,Rekabetçi Karşılaştırma
+Mağaza,Scale-up,23594,1316,103,7101,EMEA,P-103,Sadık Müşteri,0.1103204487893166,Sektör Raporu İndirme
+WhatsApp,Akademisyen,25969,1880,72,7985,APAC,P-103,Stratejik Hesap,0.12539290741170725,Ücretsiz Danışmanlık
+API,Kalite Arayan,52234,1330,74,4875,EMEA,P-201,Stratejik Hesap,0.1504605226112258,Rekabetçi Karşılaştırma
+Mağaza,Akademisyen,-1772,2073,107,2442,APAC,P-104,Stratejik Hesap,0.1018131143465669,Yeniden Pazarlama
+Mobil,Startup,108,1243,100,7946,EMEA,P-202,Sadık Müşteri,0.16328275312564344,Ücretsiz Danışmanlık
+Mağaza,Kurumsal,33362,1159,87,2470,APAC,P-202,Sadık Müşteri,0.14065427193151464,Sektör Raporu İndirme
+Partner,Scale-up,71879,1961,13,5080,APAC,P-104,Sadık Müşteri,0.11423140252136318,Yeniden Pazarlama
+E-posta,Akademisyen,30100,572,38,5433,LATAM,P-101,Churn Riski,0.28883062063730125,Rekabetçi Karşılaştırma
+API,Pazarlama Müdürü,41392,2717,27,7364,EMEA,P-202,Stratejik Hesap,0.1956579627933739,Yeniden Pazarlama
+Sosyal Medya,Pazarlama Müdürü,63124,1493,86,3934,APAC,P-202,Sadık Müşteri,0.13236222225806513,Sadakat Programı
+WhatsApp,Akademisyen,81880,1496,67,3786,EMEA,P-201,Yüksek Değerli,0.17429004705590848,Ücretsiz Danışmanlık
+Çağrı Merkezi,Scale-up,27131,1594,14,5789,APAC,P-101,Yeni Kazanım,0.08126982716524835,Ücretsiz Danışmanlık
+API,Startup,38914,2514,55,8108,LATAM,P-101,Yüksek Değerli,0.12807408530922215,Sektör Raporu İndirme
+Web,Scale-up,77605,1776,11,10826,APAC,P-202,Yüksek Değerli,0.13733058395229697,Sektör Raporu İndirme
+E-posta,Kalite Arayan,7241,145,59,1683,APAC,P-103,Yeni Kazanım,0.06382090772998196,Rekabetçi Karşılaştırma
+Mağaza,Scale-up,60889,2192,5,6342,EMEA,P-102,Yüksek Değerli,0.19344597919293163,Özel İndirim
+Mağaza,Teknoloji Lideri,17842,1005,79,2759,LATAM,P-202,Yüksek Değerli,0.12261342189503208,Özel İndirim
+Mağaza,Kurumsal,41424,1310,74,8139,EMEA,P-201,Yüksek Değerli,0.13452341477178245,Sektör Raporu İndirme
+Mobil,Kurumsal,34163,367,126,3137,LATAM,P-103,Yeni Kazanım,0.11760759018136543,Yeniden Pazarlama
+E-posta,Kurumsal,19111,1595,90,3812,LATAM,P-104,Yüksek Değerli,0.32799999999999996,Yeni Ürün Lansmanı
+Web,Akademisyen,18583,794,47,4030,LATAM,P-101,Sadık Müşteri,0.11015955969330316,Özel İndirim
+Sosyal Medya,Kalite Arayan,45084,1305,89,5341,EMEA,P-101,Sadık Müşteri,-0.0013730961509123563,Sektör Raporu İndirme
+Çağrı Merkezi,Kurumsal,60215,1044,14,6362,EMEA,P-104,Stratejik Hesap,0.03580903391014592,Ücretsiz Danışmanlık
+Sosyal Medya,Kurumsal,36539,2547,29,6772,LATAM,P-101,Yeni Kazanım,0.22294995424179628,Sektör Raporu İndirme
+Sosyal Medya,Akademisyen,40743,2586,72,5521,LATAM,P-103,Sadık Müşteri,0.2687310712915154,Sektör Raporu İndirme
+Chatbot,Teknoloji Lideri,51286,1269,-6,2137,LATAM,P-202,Yüksek Değerli,0.10863798788630855,Özel İndirim
+Sosyal Medya,Pazarlama Müdürü,18825,1281,60,7396,LATAM,P-103,Yeni Kazanım,0.26416977480290166,Ücretsiz Danışmanlık
+WhatsApp,Scale-up,54832,983,27,5401,LATAM,P-101,Stratejik Hesap,0.22154494070431544,Sadakat Programı
+Sosyal Medya,Pazarlama Müdürü,56508,1990,65,8505,LATAM,P-101,Churn Riski,0.1476899193998447,Yeni Ürün Lansmanı
+WhatsApp,Teknoloji Lideri,81880,1013,25,3727,EMEA,P-103,Yüksek Değerli,0.14206069067447782,Ücretsiz Danışmanlık
+WhatsApp,Kalite Arayan,31355,951,76,1441,EMEA,P-103,Stratejik Hesap,0.17706711949505247,Yeni Ürün Lansmanı
+Çağrı Merkezi,Kurumsal,29630,1903,62,5449,EMEA,P-202,Churn Riski,0.23232218816300593,Rekabetçi Karşılaştırma
+E-posta,Fiyat Odaklı,55448,871,108,8848,EMEA,P-202,Stratejik Hesap,0.19423448815145306,Ücretsiz Danışmanlık
+Chatbot,Kurumsal,56503,1212,61,5947,LATAM,P-201,Yüksek Değerli,0.1090337202093476,Sektör Raporu İndirme
+Çağrı Merkezi,Teknoloji Lideri,28010,161,35,5026,EMEA,P-103,Stratejik Hesap,0.14890142206101425,Rekabetçi Karşılaştırma
+Sosyal Medya,Fiyat Odaklı,30786,1716,53,3312,APAC,P-201,Churn Riski,0.31987921906766537,Sektör Raporu İndirme
+Mobil,Pazarlama Müdürü,50654,2558,16,10028,LATAM,P-102,Yeni Kazanım,0.18264696332635558,Yeniden Pazarlama
+Mağaza,Startup,21856,1728,75,2905,APAC,P-202,Yüksek Değerli,0.23167726304289604,Sektör Raporu İndirme
+Sosyal Medya,Akademisyen,30630,2232,81,3682,APAC,P-103,Churn Riski,0.2055451491644025,Yeni Ürün Lansmanı
+WhatsApp,Pazarlama Müdürü,41153,662,130,6993,EMEA,P-101,Yüksek Değerli,0.18440348155334416,Rekabetçi Karşılaştırma
+Sosyal Medya,Fiyat Odaklı,60223,1398,40,793,EMEA,P-104,Stratejik Hesap,0.17134229311259372,Özel İndirim
+Çağrı Merkezi,Pazarlama Müdürü,26547,596,52,8793,LATAM,P-102,Stratejik Hesap,0.2339034711020358,Özel İndirim
+API,Akademisyen,504,1082,42,7131,APAC,P-202,Stratejik Hesap,0.21972466145544486,Rekabetçi Karşılaştırma
+Sosyal Medya,Pazarlama Müdürü,-1058,1763,68,7834,EMEA,P-101,Churn Riski,0.18365275017136276,Özel İndirim

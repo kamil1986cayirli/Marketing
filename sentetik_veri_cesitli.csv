@@ -1,0 +1,151 @@
+Kanal,Persona,Harcama,Tiklama,Siparis_Sayisi,Temel_AOV,Bölge,Ürün ID,Segment,Churn rate,Kampanya
+Google Search,Akademisyen,48227,193,83,6798,NA,P-104,Churn Riski,0.152,Yeni Ürün Lansmanı
+LinkedIn Ads,Startup,30827,1276,109,3389,APAC,P-201,Yüksek Değerli,0.226,Ücretsiz Danışmanlık
+Content Marketing,Fiyat Odaklı,26660,318,43,6142,APAC,P-202,Stratejik Hesap,0.119,Özel İndirim
+Partner Pazarlaması,Pazarlama Müdürü,42266,1843,87,5116,APAC,P-201,Sadık Müşteri,0.142,Ücretsiz Danışmanlık
+Meta Ads,Kurumsal,62699,2074,19,5926,LATAM,P-101,Yeni Kazanım,0.136,Yeniden Pazarlama
+Basın Bültenleri,Kalite Arayan,12174,527,101,1709,LATAM,P-102,Stratejik Hesap,0.245,Sadakat Programı
+Organik Arama (SEO),Fiyat Odaklı,25430,1816,31,6076,APAC,P-202,Churn Riski,0.153,Sektör Raporu İndirme
+LinkedIn Ads,Startup,67428,1762,13,8877,NA,P-101,Churn Riski,0.063,Sektör Raporu İndirme
+Basın Bültenleri,Teknoloji Lideri,19785,1691,93,3289,NA,P-102,Churn Riski,0.205,Yeni Ürün Lansmanı
+Google Search,Kurumsal,65513,802,66,9059,LATAM,P-102,Stratejik Hesap,0.249,Sadakat Programı
+LinkedIn Ads,Startup,43538,177,109,6229,NA,P-202,Yeni Kazanım,0.057,Özel İndirim
+E-posta Bültenleri,Kalite Arayan,59881,403,94,1270,EMEA,P-104,Sadık Müşteri,0.268,Yeni Ürün Lansmanı
+E-posta Bültenleri,Fiyat Odaklı,49589,2294,36,3332,LATAM,P-104,Stratejik Hesap,0.25,Yeniden Pazarlama
+Partner Pazarlaması,Startup,24303,332,115,7960,LATAM,P-201,Yüksek Değerli,0.267,Yeni Ürün Lansmanı
+Meta Ads,Akademisyen,39528,1810,58,6711,NA,P-103,Churn Riski,0.182,Özel İndirim
+Organik Arama (SEO),Kurumsal,31511,951,38,7574,APAC,P-102,Churn Riski,0.29,Sektör Raporu İndirme
+Webinar,Teknoloji Lideri,55246,1453,10,6207,EMEA,P-102,Yüksek Değerli,0.235,Yeni Ürün Lansmanı
+Webinar,Kurumsal,14911,1157,68,2734,NA,P-104,Yeni Kazanım,0.076,Özel İndirim
+Meta Ads,Pazarlama Müdürü,68151,2353,26,7237,NA,P-103,Churn Riski,0.286,Ücretsiz Danışmanlık
+Basın Bültenleri,Scale-up,40929,662,119,6370,NA,P-201,Sadık Müşteri,0.045,Yeniden Pazarlama
+Content Marketing,Teknoloji Lideri,23127,1279,50,8448,NA,P-201,Churn Riski,0.186,Yeniden Pazarlama
+Content Marketing,Kalite Arayan,28625,1398,66,7512,LATAM,P-101,Churn Riski,0.133,Yeni Ürün Lansmanı
+Partner Pazarlaması,Teknoloji Lideri,13475,260,23,5219,APAC,P-202,Stratejik Hesap,0.175,Rekabetçi Karşılaştırma
+Google Search,Kurumsal,12326,2066,54,4053,NA,P-103,Stratejik Hesap,0.069,Yeniden Pazarlama
+Basın Bültenleri,Pazarlama Müdürü,11273,1019,76,5241,EMEA,P-202,Sadık Müşteri,0.264,Sektör Raporu İndirme
+Webinar,Kalite Arayan,74818,266,26,5729,NA,P-202,Sadık Müşteri,0.207,Sektör Raporu İndirme
+Webinar,Teknoloji Lideri,46095,735,36,6917,LATAM,P-202,Stratejik Hesap,0.278,Sadakat Programı
+E-posta Bültenleri,Kurumsal,48498,867,34,3607,APAC,P-102,Sadık Müşteri,0.089,Yeni Ürün Lansmanı
+Content Marketing,Scale-up,40908,1591,23,4565,NA,P-103,Churn Riski,0.134,Sadakat Programı
+Meta Ads,Kalite Arayan,65097,1793,11,3163,APAC,P-102,Yeni Kazanım,0.281,Ücretsiz Danışmanlık
+Partner Pazarlaması,Kurumsal,31597,855,94,7432,LATAM,P-102,Yüksek Değerli,0.141,Ücretsiz Danışmanlık
+Meta Ads,Scale-up,74669,1497,118,5434,EMEA,P-103,Yüksek Değerli,0.225,Özel İndirim
+Content Marketing,Teknoloji Lideri,20935,1117,96,8282,APAC,P-202,Sadık Müşteri,0.101,Özel İndirim
+Meta Ads,Kurumsal,45982,1196,95,8982,EMEA,P-101,Yüksek Değerli,0.068,Özel İndirim
+Partner Pazarlaması,Scale-up,29164,573,98,4222,LATAM,P-104,Churn Riski,0.295,Yeniden Pazarlama
+Organik Arama (SEO),Pazarlama Müdürü,71976,1614,13,8847,EMEA,P-104,Sadık Müşteri,0.271,Sektör Raporu İndirme
+Google Search,Scale-up,19374,2348,117,9303,APAC,P-103,Churn Riski,0.195,Yeni Ürün Lansmanı
+LinkedIn Ads,Scale-up,21520,1453,83,8910,NA,P-104,Stratejik Hesap,0.115,Yeni Ürün Lansmanı
+E-posta Bültenleri,Teknoloji Lideri,41102,1052,86,9400,APAC,P-102,Churn Riski,0.099,Ücretsiz Danışmanlık
+Basın Bültenleri,Akademisyen,22823,1227,31,3470,APAC,P-202,Sadık Müşteri,0.21,Yeni Ürün Lansmanı
+LinkedIn Ads,Kurumsal,73731,1536,17,3054,EMEA,P-102,Yüksek Değerli,0.247,Sektör Raporu İndirme
+Basın Bültenleri,Startup,63889,2220,66,4412,LATAM,P-104,Yeni Kazanım,0.085,Sektör Raporu İndirme
+Meta Ads,Startup,54189,1484,47,3762,NA,P-103,Sadık Müşteri,0.262,Sadakat Programı
+Organik Arama (SEO),Teknoloji Lideri,49816,1328,44,9512,APAC,P-202,Sadık Müşteri,0.164,Yeniden Pazarlama
+Content Marketing,Akademisyen,30721,451,41,1433,APAC,P-202,Yeni Kazanım,0.201,Sektör Raporu İndirme
+Content Marketing,Kurumsal,6941,558,84,2413,EMEA,P-101,Stratejik Hesap,0.166,Ücretsiz Danışmanlık
+Meta Ads,Pazarlama Müdürü,70678,1807,14,4628,NA,P-101,Yüksek Değerli,0.099,Yeni Ürün Lansmanı
+Webinar,Pazarlama Müdürü,22061,108,71,5772,LATAM,P-103,Yeni Kazanım,0.227,Ücretsiz Danışmanlık
+Content Marketing,Kurumsal,49997,1483,53,5754,NA,P-103,Yeni Kazanım,0.146,Yeni Ürün Lansmanı
+Meta Ads,Kurumsal,36542,401,87,3933,EMEA,P-201,Yüksek Değerli,0.235,Ücretsiz Danışmanlık
+Meta Ads,Kurumsal,74909,1060,102,1373,LATAM,P-104,Stratejik Hesap,0.119,Sektör Raporu İndirme
+Partner Pazarlaması,Teknoloji Lideri,61329,2473,75,9675,APAC,P-104,Yüksek Değerli,0.166,Ücretsiz Danışmanlık
+Organik Arama (SEO),Teknoloji Lideri,12755,2195,46,6904,NA,P-103,Stratejik Hesap,0.218,Yeniden Pazarlama
+Partner Pazarlaması,Akademisyen,6758,1252,99,6646,LATAM,P-201,Churn Riski,0.176,Yeni Ürün Lansmanı
+Partner Pazarlaması,Scale-up,23078,2003,70,5069,LATAM,P-103,Yeni Kazanım,0.114,Sektör Raporu İndirme
+Meta Ads,Fiyat Odaklı,68573,646,47,3546,EMEA,P-103,Stratejik Hesap,0.039,Sektör Raporu İndirme
+Basın Bültenleri,Akademisyen,53010,519,24,1892,EMEA,P-103,Stratejik Hesap,0.022,Sadakat Programı
+Webinar,Kalite Arayan,6209,1150,38,9242,EMEA,P-201,Sadık Müşteri,0.257,Yeni Ürün Lansmanı
+Content Marketing,Teknoloji Lideri,35578,1460,40,9815,EMEA,P-102,Yüksek Değerli,0.258,Rekabetçi Karşılaştırma
+Google Search,Fiyat Odaklı,53856,756,77,2514,EMEA,P-103,Yüksek Değerli,0.19,Ücretsiz Danışmanlık
+LinkedIn Ads,Kalite Arayan,23969,158,39,4986,APAC,P-104,Yeni Kazanım,0.087,Özel İndirim
+Google Search,Akademisyen,54514,2148,56,3634,EMEA,P-103,Yüksek Değerli,0.237,Sektör Raporu İndirme
+Organik Arama (SEO),Scale-up,21826,1764,36,8680,APAC,P-202,Stratejik Hesap,0.244,Sektör Raporu İndirme
+Google Search,Akademisyen,7702,1111,108,6983,NA,P-104,Stratejik Hesap,0.135,Yeniden Pazarlama
+LinkedIn Ads,Akademisyen,34810,170,9,3518,APAC,P-103,Sadık Müşteri,0.184,Özel İndirim
+Organik Arama (SEO),Teknoloji Lideri,7596,1300,19,2576,LATAM,P-102,Yüksek Değerli,0.126,Sadakat Programı
+Meta Ads,Fiyat Odaklı,69860,894,52,2382,EMEA,P-101,Stratejik Hesap,0.075,Rekabetçi Karşılaştırma
+Google Search,Teknoloji Lideri,62288,1338,47,7959,NA,P-102,Churn Riski,0.243,Rekabetçi Karşılaştırma
+Webinar,Kurumsal,32026,1554,101,6778,APAC,P-103,Yeni Kazanım,0.249,Ücretsiz Danışmanlık
+Basın Bültenleri,Kalite Arayan,60976,626,13,7450,EMEA,P-104,Stratejik Hesap,0.169,Ücretsiz Danışmanlık
+Basın Bültenleri,Fiyat Odaklı,20221,2050,30,5499,NA,P-101,Yüksek Değerli,0.12,Sektör Raporu İndirme
+LinkedIn Ads,Kalite Arayan,37634,612,62,4214,LATAM,P-201,Churn Riski,0.215,Sektör Raporu İndirme
+E-posta Bültenleri,Akademisyen,10723,1735,104,1871,EMEA,P-202,Churn Riski,0.175,Yeniden Pazarlama
+LinkedIn Ads,Startup,43375,1583,64,9368,NA,P-102,Yeni Kazanım,0.113,Yeniden Pazarlama
+Meta Ads,Startup,68886,1723,33,7367,NA,P-103,Sadık Müşteri,0.219,Yeniden Pazarlama
+Webinar,Kalite Arayan,41509,2315,68,4057,EMEA,P-102,Stratejik Hesap,0.122,Özel İndirim
+Meta Ads,Startup,26523,889,13,7818,EMEA,P-103,Sadık Müşteri,0.067,Yeni Ürün Lansmanı
+Basın Bültenleri,Scale-up,72349,670,12,3836,NA,P-101,Churn Riski,0.071,Ücretsiz Danışmanlık
+Content Marketing,Kalite Arayan,61077,183,88,9309,EMEA,P-103,Churn Riski,0.064,Ücretsiz Danışmanlık
+Webinar,Akademisyen,12263,1747,86,2729,LATAM,P-202,Yeni Kazanım,0.28,Yeniden Pazarlama
+Partner Pazarlaması,Startup,57001,1608,91,1510,LATAM,P-104,Stratejik Hesap,0.059,Rekabetçi Karşılaştırma
+E-posta Bültenleri,Scale-up,36927,555,48,2610,EMEA,P-201,Sadık Müşteri,0.027,Rekabetçi Karşılaştırma
+Meta Ads,Scale-up,65016,1975,114,9957,LATAM,P-201,Churn Riski,0.151,Yeniden Pazarlama
+Partner Pazarlaması,Scale-up,61506,2057,77,9204,APAC,P-202,Yeni Kazanım,0.261,Yeniden Pazarlama
+Google Search,Startup,71776,163,117,8054,LATAM,P-103,Churn Riski,0.191,Yeniden Pazarlama
+LinkedIn Ads,Scale-up,72488,1297,28,1936,NA,P-103,Yeni Kazanım,0.21,Yeni Ürün Lansmanı
+Google Search,Akademisyen,43581,1720,108,5406,LATAM,P-104,Yeni Kazanım,0.212,Özel İndirim
+Organik Arama (SEO),Startup,35684,2465,59,6430,LATAM,P-201,Stratejik Hesap,0.022,Sadakat Programı
+Google Search,Pazarlama Müdürü,32745,1534,64,5151,EMEA,P-102,Yüksek Değerli,0.142,Yeniden Pazarlama
+Webinar,Scale-up,43484,802,33,3085,APAC,P-202,Churn Riski,0.213,Yeniden Pazarlama
+Google Search,Fiyat Odaklı,15266,595,79,2422,APAC,P-104,Yüksek Değerli,0.135,Özel İndirim
+Meta Ads,Startup,74290,769,22,5868,EMEA,P-202,Churn Riski,0.295,Yeniden Pazarlama
+Webinar,Kalite Arayan,51134,686,62,3720,EMEA,P-103,Stratejik Hesap,0.164,Özel İndirim
+Organik Arama (SEO),Teknoloji Lideri,28168,568,35,1621,APAC,P-104,Yeni Kazanım,0.284,Yeniden Pazarlama
+Basın Bültenleri,Fiyat Odaklı,46426,1140,108,7121,NA,P-202,Yüksek Değerli,0.133,Sektör Raporu İndirme
+Partner Pazarlaması,Startup,43867,1191,5,3341,APAC,P-202,Yüksek Değerli,0.188,Sadakat Programı
+Basın Bültenleri,Kalite Arayan,7494,1111,40,2057,APAC,P-202,Yeni Kazanım,0.221,Rekabetçi Karşılaştırma
+Webinar,Pazarlama Müdürü,66490,1120,73,4080,NA,P-102,Yüksek Değerli,0.238,Sektör Raporu İndirme
+LinkedIn Ads,Teknoloji Lideri,11207,1216,31,7950,LATAM,P-102,Churn Riski,0.294,Özel İndirim
+Partner Pazarlaması,Scale-up,61202,529,96,1887,LATAM,P-202,Yeni Kazanım,0.175,Sadakat Programı
+E-posta Bültenleri,Fiyat Odaklı,24071,592,26,2041,APAC,P-103,Yüksek Değerli,0.192,Rekabetçi Karşılaştırma
+Content Marketing,Pazarlama Müdürü,32548,854,84,4563,LATAM,P-202,Yüksek Değerli,0.02,Özel İndirim
+LinkedIn Ads,Akademisyen,51779,1111,99,9789,LATAM,P-104,Churn Riski,0.092,Ücretsiz Danışmanlık
+E-posta Bültenleri,Akademisyen,9806,1540,91,1768,APAC,P-201,Churn Riski,0.29,Ücretsiz Danışmanlık
+Partner Pazarlaması,Pazarlama Müdürü,42548,2142,106,6154,EMEA,P-101,Yüksek Değerli,0.282,Rekabetçi Karşılaştırma
+Content Marketing,Kurumsal,33882,162,48,9951,APAC,P-103,Stratejik Hesap,0.09,Özel İndirim
+Basın Bültenleri,Teknoloji Lideri,33267,147,51,5741,LATAM,P-101,Yüksek Değerli,0.065,Sektör Raporu İndirme
+Google Search,Akademisyen,8028,2065,100,8872,APAC,P-103,Churn Riski,0.121,Sektör Raporu İndirme
+Content Marketing,Pazarlama Müdürü,47841,1603,88,4477,APAC,P-102,Churn Riski,0.167,Sadakat Programı
+Partner Pazarlaması,Teknoloji Lideri,26768,2460,98,5309,EMEA,P-201,Sadık Müşteri,0.036,Ücretsiz Danışmanlık
+Partner Pazarlaması,Scale-up,45284,998,69,3072,EMEA,P-102,Churn Riski,0.199,Ücretsiz Danışmanlık
+Content Marketing,Pazarlama Müdürü,72771,568,94,4214,APAC,P-201,Stratejik Hesap,0.3,Yeniden Pazarlama
+Partner Pazarlaması,Kurumsal,11963,1606,13,5987,NA,P-104,Sadık Müşteri,0.028,Yeni Ürün Lansmanı
+Content Marketing,Fiyat Odaklı,39990,668,51,2802,EMEA,P-201,Sadık Müşteri,0.174,Özel İndirim
+Google Search,Startup,67789,177,111,6951,LATAM,P-102,Stratejik Hesap,0.248,Sektör Raporu İndirme
+Google Search,Teknoloji Lideri,34405,525,80,3315,LATAM,P-201,Yüksek Değerli,0.183,Rekabetçi Karşılaştırma
+LinkedIn Ads,Kurumsal,5414,1290,64,6653,NA,P-102,Yüksek Değerli,0.271,Sektör Raporu İndirme
+Google Search,Fiyat Odaklı,25588,2480,55,7833,APAC,P-101,Yeni Kazanım,0.079,Sektör Raporu İndirme
+Content Marketing,Scale-up,41592,226,30,7651,LATAM,P-104,Stratejik Hesap,0.13,Özel İndirim
+LinkedIn Ads,Startup,8050,695,18,4356,LATAM,P-104,Sadık Müşteri,0.041,Ücretsiz Danışmanlık
+E-posta Bültenleri,Scale-up,8468,694,68,3118,LATAM,P-102,Churn Riski,0.142,Yeni Ürün Lansmanı
+Webinar,Kurumsal,11165,1299,51,9705,NA,P-201,Yüksek Değerli,0.098,Özel İndirim
+Partner Pazarlaması,Pazarlama Müdürü,48693,2355,8,9823,NA,P-201,Yüksek Değerli,0.063,Rekabetçi Karşılaştırma
+Organik Arama (SEO),Kurumsal,31280,446,68,1446,NA,P-103,Churn Riski,0.069,Yeniden Pazarlama
+Partner Pazarlaması,Akademisyen,68515,2478,6,4225,APAC,P-101,Yeni Kazanım,0.235,Rekabetçi Karşılaştırma
+Organik Arama (SEO),Akademisyen,41751,784,6,9007,APAC,P-202,Sadık Müşteri,0.028,Rekabetçi Karşılaştırma
+Meta Ads,Scale-up,8655,2158,56,6250,APAC,P-102,Yüksek Değerli,0.058,Yeniden Pazarlama
+LinkedIn Ads,Kurumsal,6517,2002,44,8206,LATAM,P-103,Sadık Müşteri,0.147,Sektör Raporu İndirme
+Meta Ads,Scale-up,13487,661,106,2704,EMEA,P-101,Yüksek Değerli,0.041,Sadakat Programı
+Content Marketing,Fiyat Odaklı,19955,2180,19,3532,EMEA,P-202,Yüksek Değerli,0.062,Yeni Ürün Lansmanı
+Basın Bültenleri,Akademisyen,47859,2034,92,5000,LATAM,P-102,Sadık Müşteri,0.031,Sektör Raporu İndirme
+Basın Bültenleri,Pazarlama Müdürü,5199,981,65,9552,APAC,P-102,Stratejik Hesap,0.153,Sadakat Programı
+LinkedIn Ads,Teknoloji Lideri,15340,313,68,6607,NA,P-101,Yeni Kazanım,0.282,Ücretsiz Danışmanlık
+LinkedIn Ads,Startup,16910,1495,19,6182,EMEA,P-104,Sadık Müşteri,0.098,Yeniden Pazarlama
+Organik Arama (SEO),Fiyat Odaklı,52413,2104,113,5473,EMEA,P-103,Churn Riski,0.026,Yeni Ürün Lansmanı
+Webinar,Scale-up,70179,2008,83,3053,LATAM,P-202,Churn Riski,0.103,Sadakat Programı
+Meta Ads,Akademisyen,22226,2374,115,8605,NA,P-101,Yeni Kazanım,0.188,Rekabetçi Karşılaştırma
+LinkedIn Ads,Akademisyen,68210,279,103,9802,LATAM,P-104,Stratejik Hesap,0.153,Sadakat Programı
+Meta Ads,Teknoloji Lideri,28937,2177,89,3113,LATAM,P-202,Stratejik Hesap,0.203,Ücretsiz Danışmanlık
+LinkedIn Ads,Scale-up,68735,1830,117,5519,EMEA,P-102,Stratejik Hesap,0.15,Yeni Ürün Lansmanı
+Basın Bültenleri,Pazarlama Müdürü,40608,1772,31,8516,APAC,P-202,Yeni Kazanım,0.125,Yeni Ürün Lansmanı
+Organik Arama (SEO),Pazarlama Müdürü,22421,1017,89,1279,EMEA,P-201,Churn Riski,0.146,Yeni Ürün Lansmanı
+Organik Arama (SEO),Teknoloji Lideri,11617,262,20,9744,LATAM,P-201,Stratejik Hesap,0.298,Rekabetçi Karşılaştırma
+Content Marketing,Teknoloji Lideri,23617,528,117,7957,APAC,P-101,Stratejik Hesap,0.193,Ücretsiz Danışmanlık
+Webinar,Pazarlama Müdürü,60105,1968,21,2679,APAC,P-102,Stratejik Hesap,0.102,Ücretsiz Danışmanlık
+Google Search,Fiyat Odaklı,67173,1978,58,1712,NA,P-201,Yüksek Değerli,0.236,Yeni Ürün Lansmanı
+Basın Bültenleri,Pazarlama Müdürü,50209,2327,22,5843,NA,P-202,Yüksek Değerli,0.097,Yeni Ürün Lansmanı
+LinkedIn Ads,Teknoloji Lideri,56243,906,110,7765,NA,P-104,Yüksek Değerli,0.025,Özel İndirim
+Basın Bültenleri,Teknoloji Lideri,65842,753,6,3278,APAC,P-201,Churn Riski,0.231,Yeniden Pazarlama
+Partner Pazarlaması,Kalite Arayan,52051,853,15,2673,NA,P-201,Yüksek Değerli,0.234,Rekabetçi Karşılaştırma
